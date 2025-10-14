@@ -7,6 +7,13 @@
 * Start from the first day after the first-week meeting
 * Finish after the second-week meeting
 
+# Tips for handling community issues:
+
+- If an issue has been answered or resolved, please close it directly.
+- If you need more time to investigate the issue, please add the require/investigate label to prevent it from being deleted by the bot.
+- If an issue contains enough information and is ready for development, assign it to the Planning milestone.
+
+Key point: If an issue requires development, assign it to the Planning milestone. Otherwise, close it when it’s answered.
 
 # Responsibility
 
