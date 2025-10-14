@@ -7,7 +7,7 @@
 * Start from the first day after the first-week meeting
 * Finish after the second-week meeting
 
-# Tips for handling community issues:
+# Tips for handling community issues
 
 - If an issue has been answered or resolved, please close it directly.
 - If you need more time to investigate the issue, please add the require/investigate label to prevent it from being deleted by the bot.
