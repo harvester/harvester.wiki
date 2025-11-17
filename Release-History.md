@@ -1,5 +1,6 @@
 # Releases
 
+* [Harvester v1.6.0](#harvester-v160) - August 2025
 * [Harvester v1.5.1](#harvester-v151) - June 2025
 * [Harvester v1.4.3](#harvester-v143) - May 2025
 * [Harvester v1.5.0](#harvester-v150) - April 2025
@@ -23,6 +24,32 @@
 * [Harvester v1.0.0](#harvester-v100) - December 2021
 * [Harvester v0.3.0](#harvester-v100) - October 2021
 * [Harvester v0.2.0](#harvester-v100) - April 2021
+
+## Harvester v1.6.0
+
+* Dependent Component Upgrade
+  * K8s - RKE2 v1.33
+  * Longhorn - v1.9.1
+  * Rancher - v2.12.0
+  * KubeVirt - v1.5.2
+  * Kube-OVN - 1.13.13
+  * SLE Micro - v5.5
+* [Kube-OVN integration for SDN](https://github.com/harvester/harvester/issues/7397) - _**Experimental**_ 
+  * [Kube-OVN install operator](https://github.com/harvester/harvester/issues/7936)
+  * [Virtual Switch/Router](https://github.com/harvester/harvester/issues/7332)
+  * [Network microsegmentation via network policy](https://github.com/harvester/harvester/issues/7381)
+  * [VXLAN support](https://github.com/harvester/harvester/issues/2322)
+* [3rd-party storage enhancements](https://github.com/harvester/harvester/issues/8026)
+  * [Extend vm-import-controller to support 3rd party CSI](https://github.com/harvester/harvester/issues/8074)
+  * [3rd party CSI support for guest clusters provisioned by rancher](https://github.com/harvester/harvester/issues/8075)
+  * [Harvester CSI changes for supporting 3rd party CSI volumes for guest workloads](https://github.com/harvester/harvester/issues/8076)
+  * [Expose CDI settings in Harvester to allow fine-tuning CDI settings for day 2 operations](https://github.com/harvester/harvester/issues/8077)
+  * [Online resize of disks/volumes attached to virtual machines](https://github.com/harvester/harvester/issues/2811)
+* [Airgap Upgrade via ISO upload](https://github.com/harvester/harvester/issues/8078)
+* [Live migration network](https://github.com/harvester/harvester/issues/5848)
+* [Live migration progress awareness](https://github.com/harvester/harvester/issues/4352)
+* [Longhorn v1 data engine - volume encryption GA](https://github.com/harvester/harvester/issues/8148)
+* [CPU / Memory hotplug support](https://github.com/harvester/harvester/issues/5835)
 
 ## Harvester v1.5.1
 
