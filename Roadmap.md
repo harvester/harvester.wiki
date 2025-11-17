@@ -20,6 +20,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
   * Longhorn - v1.10
   * Rancher - v2.13
   * KubeVirt - v1.6
+  * Kube-OVN - v1.14
   * SLE Micro - v6.1/6.2
 * [Update/upgrade improvements](https://github.com/harvester/harvester/issues/4926)
 * [Auto Live Migration (rebalance VM workloads)](https://github.com/harvester/harvester/issues/2311)
