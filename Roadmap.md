@@ -21,7 +21,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
   * Rancher - v2.13
   * KubeVirt - v1.6
   * Kube-OVN - v1.14
-  * SLE Micro - v6.1/6.2
+  * SLE Micro - v6.1
 * [Update/upgrade improvements](https://github.com/harvester/harvester/issues/4926)
 * [Auto Live Migration (rebalance VM workloads)](https://github.com/harvester/harvester/issues/2311)
 * [Add support for MIG-based vGPUs in Harvester](https://github.com/harvester/harvester/issues/8652)
@@ -56,7 +56,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
   * Rancher - v2.14
   * KubeVirt - v1.7
   * Kube-OVN - v1.15
-  * SLE Micro - v6.1/6.2
+  * SLE Micro - v6.2
   * CDI
 
 ## Harvester v1.9.0
