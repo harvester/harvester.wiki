@@ -55,7 +55,9 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
   * Longhorn - v1.11
   * Rancher - v2.14
   * KubeVirt - v1.7
+  * Kube-OVN - v1.15
   * SLE Micro - v6.1/6.2
+  * CDI
 
 ## Harvester v1.9.0
 
@@ -67,5 +69,6 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
   * Longhorn - v1.12
   * Rancher - v2.15
   * KubeVirt - v1.8
+  * Kube-OVN
   * SLE Micro - v6.1/6.2
-
+  * CDI
