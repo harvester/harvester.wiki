@@ -21,7 +21,6 @@ We welcome and appreciate all contributions, including issue reporting, document
 - [[Branch Management|Creating a new milestone]]
 - [[Release Process|Create a Harvester release]]
 - [[Backport Policy]]
-- [[Release Testing Process]]
 - [[Component & Library Update Policy]]
 
 # Project Management
