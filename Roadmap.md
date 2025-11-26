@@ -51,7 +51,6 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
   * Kube-OVN - v1.15
   * SLE Micro - v6.2
   * CDI
-
 * [Update/upgrade Improvements](https://github.com/harvester/harvester/issues/4926)
 * [Hotplug resources - CD-ROM](https://github.com/harvester/harvester/issues/8283)
 * [SUSE Observability Integration](https://github.com/harvester/harvester/issues/8282)
@@ -71,5 +70,4 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
   * Kube-OVN
   * SLE Micro - v6.1/6.2
   * CDI
-
 * [Bare-Metal containers feature (switching vCluster to k3k)](https://github.com/harvester/harvester/issues/5820)
