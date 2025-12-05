@@ -35,7 +35,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 * [VM VLAN Trunking](https://github.com/harvester/harvester/issues/766)
 * [VM Importer – OVF Import](https://github.com/harvester/harvester/issues/4742)
 * [Support Volume Snapshots in Guest Clusters](https://github.com/harvester/harvester/issues/3778)
-* [Multipath device support for node-disk-manager](https://github.com/harvester/harvester/issues/6975)
+* [Multipath Device Support for node-disk-manager](https://github.com/harvester/harvester/issues/6975)
 
 # Planned Release
 
