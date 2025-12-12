@@ -1,6 +1,14 @@
 ## Overview
 
-Harvester's base operating system is derived from [SUSE Linux Micro](https://www.suse.com/products/micro/), specifically the [registry.suse.com/suse/sle-micro/5.5:latest](https://registry.suse.com/repositories/suse-sle-micro-5-5) image.
+Harvester's base operating system is derived from [SUSE Linux Micro](https://www.suse.com/products/micro/).
+
+| Harvester Version | Container Image |
+| ----------------- | --------------- |
+| v1.7.x            | [registry.suse.com/suse/sl-micro/6.1/baremetal-os-container:latest](https://registry.suse.com/repositories/suse-sl-micro-6-1-baremetal-os-container) |
+| v1.6.x            | [registry.suse.com/suse/sle-micro/5.5:latest](https://registry.suse.com/repositories/suse-sle-micro-5-5) |
+| v1.5.x            | [registry.suse.com/suse/sle-micro/5.5:latest](https://registry.suse.com/repositories/suse-sle-micro-5-5) |
+| v1.4.x            | [registry.suse.com/suse/sle-micro/5.5:latest](https://registry.suse.com/repositories/suse-sle-micro-5-5) |
+| v1.3.x            | registry.suse.com/suse/sle-micro-rancher/5.4:latest |
 
 Container images for the base OS (and headers, needed for nvidia-driver-toolkit) are built in subprojects of [isv:Rancher:Harvester:OS](https://build.opensuse.org/project/subprojects/isv:Rancher:Harvester:OS) on [OBS](https://build.opensuse.org/), and published on [registry.opensuse.org](https://registry.opensuse.org/cgi-bin/cooverview?srch_term=project%3D%5Eisv%3ARancher%3AHarvester%3AOS%3A+container%3D.*). The subprojects are named for Harvester versions, and produce two images (baseos and baseos-headers) for each version stream of Harvester, plus the "Dev" or next version.  These images are automatically rebuilt when the underlying SL Micro image or any included packages are updated.
 
@@ -93,4 +101,6 @@ index ba37af2..9e480bb 100644
 
 Then, run `make` to build your ISO image.
 
-_NOTE: This is ONLY appropriate for local development or testing purposes.  DO NOT INCLUDE `zypper addrepo` lines when submitting your final changes back to baseos on OBS.  Thank you :-)_
+**NOTE**:
+- _The above example will work for Harvester v1.6.x and earlier based on SLE Micro 5.5. The above repos may not work with Harvester v1.7.x and newer on SL Micro 6.x (TODO: add example with correct repos)
+- _This is ONLY appropriate for local development or testing purposes.  DO NOT INCLUDE `zypper addrepo` lines when submitting your final changes back to baseos on OBS.  Thank you :-)_
