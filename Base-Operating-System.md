@@ -102,5 +102,5 @@ index ba37af2..9e480bb 100644
 Then, run `make` to build your ISO image.
 
 **NOTE**:
-- _The above example will work for Harvester v1.6.x and earlier based on SLE Micro 5.5. The above repos may not work with Harvester v1.7.x and newer on SL Micro 6.x (TODO: add example with correct repos)
+- _The above example will work for Harvester v1.6.x and earlier based on SLE Micro 5.5. The above repos may not work with Harvester v1.7.x and newer on SL Micro 6.x (TODO: add example with correct repos)_
 - _This is ONLY appropriate for local development or testing purposes.  DO NOT INCLUDE `zypper addrepo` lines when submitting your final changes back to baseos on OBS.  Thank you :-)_
