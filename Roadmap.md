@@ -28,10 +28,8 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 * [SLE Micro 6 Base OS](https://github.com/harvester/harvester/issues/7025)
 * [Hotplug Resource – NIC](https://github.com/harvester/harvester/issues/7042)
 * [Pause-Ability of Node Upgrades](https://github.com/harvester/harvester/issues/8980)
-* [Third Party Storage Enhancements](https://github.com/harvester/harvester/issues/8026)
 * [Shared VM Disk for Third Party Storage](https://github.com/harvester/harvester/issues/8422)
 * [Transparent Hugepage Support](https://github.com/harvester/harvester/issues/5006)
-* [CPU Masking for VM Live Migration](https://github.com/harvester/harvester/issues/3015)
 * [VM VLAN Trunking](https://github.com/harvester/harvester/issues/766)
 * [VM Importer – OVF Import](https://github.com/harvester/harvester/issues/4742)
 * [Support Volume Snapshots in Guest Clusters](https://github.com/harvester/harvester/issues/3778)
@@ -57,6 +55,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 * [SUSE Observability Integration](https://github.com/harvester/harvester/issues/8282)
 * [Pod Security Admission (PSA) Integration](https://github.com/harvester/harvester/issues/8196)
 * [Hardening Guidance](https://github.com/harvester/harvester/issues/8792)
+* [CPU Masking for VM Live Migration](https://github.com/harvester/harvester/issues/3015)
 
 ## Harvester v1.9.0
 
