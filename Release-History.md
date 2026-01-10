@@ -1,5 +1,7 @@
 # Releases
 
+* [Harvester v1.6.0](#harvester-v160) - December 2025
+* [Harvester v1.6.1](#harvester-v161) - October 2025
 * [Harvester v1.6.0](#harvester-v160) - August 2025
 * [Harvester v1.5.1](#harvester-v151) - June 2025
 * [Harvester v1.4.3](#harvester-v143) - May 2025
@@ -11,7 +13,6 @@
 * [Harvester v1.3.1](#harvester-v131) - June 2024
 * [Harvester v1.2.2](#harvester-v122) - May 2024
 * [Harvester v1.3.0](#harvester-v130) - March 2024
-
 * [Harvester v1.1.3](#harvester-v113) - December 2023
 * [Harvester v1.2.1](#harvester-v121) - October 2023
 * [Harvester v1.2.0](#harvester-v120) - September 2023
@@ -25,8 +26,20 @@
 * [Harvester v0.3.0](#harvester-v100) - October 2021
 * [Harvester v0.2.0](#harvester-v100) - April 2021
 
-## Harvester v1.6.0
+## Harvester v1.7.0
+* Dependent Component Upgrade
 
+
+## Harvester v1.6.1
+* Dependent Component Upgrade
+  * K8s - RKE2 v1.33
+  * Longhorn - v1.9.2
+  * Rancher - v2.12.2
+  * KubeVirt - v1.5.2
+  * SLE Micro - v5.5
+* [Release Notes](https://github.com/harvester/harvester/releases/tag/v1.6.1)
+
+## Harvester v1.6.0
 * Dependent Component Upgrade
   * K8s - RKE2 v1.33
   * Longhorn - v1.9.1
@@ -52,7 +65,6 @@
 * [CPU / Memory hotplug support](https://github.com/harvester/harvester/issues/5835)
 
 ## Harvester v1.5.1
-
 * Dependent Component Upgrade
   * K8s - v1.32.4
   * Longhorn - v1.8.2
@@ -61,7 +73,6 @@
   * SLE Micro - v5.5
 
 ## Harvester v1.4.3
-
 * Dependent Component Upgrade
   * K8s - v1.31.7+rke2r1
   * Longhorn - v1.7.3
