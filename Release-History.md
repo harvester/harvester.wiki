@@ -1,6 +1,6 @@
 # Releases
 
-* [Harvester v1.6.0](#harvester-v160) - December 2025
+* [Harvester v1.7.0](#harvester-v160) - December 2025
 * [Harvester v1.6.1](#harvester-v161) - October 2025
 * [Harvester v1.6.0](#harvester-v160) - August 2025
 * [Harvester v1.5.1](#harvester-v151) - June 2025
@@ -27,17 +27,36 @@
 * [Harvester v0.2.0](#harvester-v100) - April 2021
 
 ## Harvester v1.7.0
+* [Release Notes](https://github.com/harvester/harvester/releases/tag/v1.7.0)
 * Dependent Component Upgrade
-
+  * K8s - RKE2 v1.34
+  * Longhorn - v1.10.1
+  * Rancher - v2.13.0
+  * KubeVirt - v1.6.3
+  * Kube-OVN - 1.14.10
+  * SLE Micro - v6.1
+* Highlights moved from the [Roadmap Page](https://github.com/harvester/harvester/wiki/Roadmap) on release (see the [release notes](https://github.com/harvester/harvester/releases/tag/v1.7.0) for full list of Features, Enhancements, and Bug Fixes)
+  * [Containerized Upgrade Repo](https://github.com/harvester/harvester/issues/7101)
+  * [Automatic VM Workload Rebalancing](https://github.com/harvester/harvester/issues/2311)
+  * [Nvidia MIG-based vGPUs](https://github.com/harvester/harvester/issues/8652)
+  * [SLE Micro 6 Base OS](https://github.com/harvester/harvester/issues/7025)
+  * [Hotplug Resource – NIC](https://github.com/harvester/harvester/issues/7042)
+  * [Pause-Ability of Node Upgrades](https://github.com/harvester/harvester/issues/8980)
+  * [Shared VM Disk for Third Party Storage](https://github.com/harvester/harvester/issues/8422)
+  * [Transparent Hugepage Support](https://github.com/harvester/harvester/issues/5006)
+  * [VM VLAN Trunking](https://github.com/harvester/harvester/issues/766)
+  * [VM Importer – OVF Import](https://github.com/harvester/harvester/issues/4742)
+  * [Support Volume Snapshots in Guest Clusters](https://github.com/harvester/harvester/issues/3778)
+  * [Multipath Device Support for node-disk-manager](https://github.com/harvester/harvester/issues/6975)
 
 ## Harvester v1.6.1
+* [Release Notes](https://github.com/harvester/harvester/releases/tag/v1.6.1)
 * Dependent Component Upgrade
   * K8s - RKE2 v1.33
   * Longhorn - v1.9.2
   * Rancher - v2.12.2
   * KubeVirt - v1.5.2
   * SLE Micro - v5.5
-* [Release Notes](https://github.com/harvester/harvester/releases/tag/v1.6.1)
 
 ## Harvester v1.6.0
 * Dependent Component Upgrade
