@@ -10,18 +10,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 
 # Upcoming Releases
 
-## Harvester v1.7.1
-**ETA:** Feburay 2025
-* Dependent Component Upgrade
-  * K8s - RKE2 v1.34.x
-  * Longhorn - v1.10.x
-  * Rancher - v2.13.x
-  * KubeVirt - v1.6.x
-  * Kube-OVN - v1.14.x
-  * SLE Micro - v6.1
-  * CDI -v1.62.x
-
-## Harvester v1.8.0
+## Harvester v1.8
 **ETA:** April 2025
 > [!Important]
 > The scope has not been finalized yet. The items below are tentatively planned for the release.
@@ -52,7 +41,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 
 # Planned Release
 
-## Harvester v1.9.0
+## Harvester v1.9
 **ETA:** August 2026
 > [!Important]
 > The scope has not been finalized yet. The items below are tentatively planned for the release.
