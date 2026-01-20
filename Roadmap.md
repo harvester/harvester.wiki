@@ -11,7 +11,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 # Upcoming Releases
 
 ## Harvester v1.8
-**ETA:** April 2025
+**ETA:** April 2025 (v1.8.0)
 > [!Important]
 > The scope has not been finalized yet. The items below are tentatively planned for the release.
 * Dependent Component Upgrade
@@ -42,7 +42,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 # Planned Release
 
 ## Harvester v1.9
-**ETA:** August 2026
+**ETA:** August 2026 (v1.9.0)
 > [!Important]
 > The scope has not been finalized yet. The items below are tentatively planned for the release.
 * Dependent Component Upgrade
