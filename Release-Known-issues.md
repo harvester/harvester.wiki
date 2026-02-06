@@ -1,3 +1,6 @@
+## v1.7.0
+https://github.com/harvester/harvester/issues?q=is%3Aissue+label%3Aknown-issue-v1.7.0
+
 ## v1.6.0
 https://github.com/harvester/harvester/issues?q=is%3Aissue+label%3Aknown-issue-v1.6.0
 
