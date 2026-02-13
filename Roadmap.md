@@ -20,7 +20,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
   * Rancher - v2.14
   * KubeVirt - v1.7
   * Kube-OVN - v1.15
-  * SLE Micro - v6.2
+  * SLE Micro - v6.x (TBD)
   * CDI
 * [New Upgrade Manager](https://github.com/harvester/harvester/issues/7112)
 * [Bump base OS to SL Micro 6.2](https://github.com/harvester/harvester/issues/9342)
