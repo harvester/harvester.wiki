@@ -25,16 +25,16 @@ Create the `v1.8` branch for:
 
 
 ### UI Repositories
-UI follows a different naming convention. Create:
+[harvester/harvester-ui-extension](https://github.com/harvester/harvester-ui-extension) follows a different naming convention. Create:
 * `v1.8-head`
 * `release-harvester-v1.8`
 
 ### Charts Repositories
-Charts follows a different naming convention. Create:
+[harvester/charts](https://github.com/harvester/charts) follows a different naming convention. Create:
 * `release-v1.8`
 
 ### Special Case: OS2 / OBS
-* **OS2** and **OBS** (Open Build Service) branching require manual coordination.
+* **[harvester/os2](https://github.com/harvester/os2)** and **OBS** (Open Build Service) branching require manual coordination.
 * **Action**: Contact _Tim Serong_ to handle the branch creation for these components.
 
 ---
