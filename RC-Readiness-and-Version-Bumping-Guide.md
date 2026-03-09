@@ -10,9 +10,19 @@ Before creating the Release Candidate build (RC-build), ensure the corresponding
 
 ### Standard Repositories
 Create the `v1.8` branch for:
-* `harvester/harvester`
-* `harvester/harvester-installer`
+* [harvester/harvester](https://github.com/harvester/harvester)
+* [harvester/harvester-installer](https://github.com/harvester/harvester-installer)
 * Other component repositories.
+  * [harvester/node-disk-manager](https://github.com/harvester/node-disk-manager)
+  * [harvester/node-manager](https://github.com/harvester/node-manager)
+  * [harvester/load-balancer-harvester](https://github.com/harvester/load-balancer-harvester)
+  * [harvester/network-controller-harvester](https://github.com/harvester/network-controller-harvester)
+  * [harvester/networkfs-manager](https://github.com/harvester/networkfs-manager)
+  * [harvester/seeder](https://github.com/harvester/seeder)
+  * [harvester/pcidevices](https://github.com/harvester/pcidevices)
+  * [harvester/vm-import-controller](https://github.com/harvester/vm-import-controller)
+  * [harvester/eventrouter](https://github.com/harvester/eventrouter)
+
 
 ### UI Repositories
 UI follows a different naming convention. Create:
