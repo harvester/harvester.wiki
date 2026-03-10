@@ -26,7 +26,6 @@ Create the `v1.8` branch for:
 
 ### UI Repositories
 [harvester/harvester-ui-extension](https://github.com/harvester/harvester-ui-extension) follows a different naming convention. Create:
-* `v1.8-head`
 * `release-harvester-v1.8`
 
 ### Charts Repositories
