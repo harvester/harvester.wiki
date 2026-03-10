@@ -26,13 +26,14 @@ Create the `v1.8` branch for:
   * [harvester/csi-driver-lvm](https://github.com/harvester/csi-driver-lvm)
   * [harvester/vm-dhcp-controller](https://github.com/harvester/vm-dhcp-controller)
   * [harvester/storage-validator](https://github.com/harvester/storage-validator)
+  * [harvester/addons](https://github.com/harvester/addons)
 
 ### UI Repositories
 [harvester/harvester-ui-extension](https://github.com/harvester/harvester-ui-extension) follows a different naming convention. Create:
 * `release-harvester-v1.8`
 
 ### Charts Repositories
-[harvester/charts](https://github.com/harvester/charts) follows a different naming convention. Create:
+[harvester/charts](https://github.com/harvester/charts) follows a different naming convention and should be based on latest `release` branch. Create:
 * `release-v1.8`
 
 ### Special Case: OS2 / OBS
