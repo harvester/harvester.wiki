@@ -25,7 +25,7 @@ Create the `v1.8` branch for:
   * [harvester/terraform-provider-harvester](https://github.com/harvester/terraform-provider-harvester)
   * [harvester/csi-driver-lvm](https://github.com/harvester/csi-driver-lvm)
   * [harvester/vm-dhcp-controller](https://github.com/harvester/vm-dhcp-controller)
-
+  * [harvester/storage-validator](https://github.com/harvester/storage-validator)
 
 ### UI Repositories
 [harvester/harvester-ui-extension](https://github.com/harvester/harvester-ui-extension) follows a different naming convention. Create:
