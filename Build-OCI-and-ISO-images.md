@@ -71,6 +71,13 @@ We can build harvester ISO images in [harvester](https://github.com/harvester/ha
         ENV DAPPER_RUN_ARGS "-v /var/run/docker/containerd/containerd.sock:/run/containerd/containerd.sock -v /path/to/local/harvester/repo:/go/src/github.com/harvester/harvester"
         ```
 
+### Use GitHub PR's
+In the [harvester-installer](https://github.com/harvester/harvester-installer) repository you can add the label `iso-artifacts` to pull requests to download the ISO image that was created by the GitHub workflow anyway.
+
+<img width="347" height="346" alt="Bildschirmfoto vom 2026-03-10 07-56-16" src="https://github.com/user-attachments/assets/e46d17b3-08d9-4e0c-8b86-c3eca7ab3591" />
+
+This is very helpful, as building ISO images on the local computer is very complex and time-consuming.
+
 ### Troubleshooting
 * BuildKit errors in spite of having it installed:
     ```
