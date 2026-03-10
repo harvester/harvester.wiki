@@ -22,6 +22,9 @@ Create the `v1.8` branch for:
   * [harvester/pcidevices](https://github.com/harvester/pcidevices)
   * [harvester/vm-import-controller](https://github.com/harvester/vm-import-controller)
   * [harvester/eventrouter](https://github.com/harvester/eventrouter)
+  * [harvester/terraform-provider-harvester](https://github.com/harvester/terraform-provider-harvester)
+  * [harvester/csi-driver-lvm](https://github.com/harvester/csi-driver-lvm)
+  * [harvester/vm-dhcp-controller](https://github.com/harvester/vm-dhcp-controller)
 
 
 ### UI Repositories
