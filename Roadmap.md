@@ -27,17 +27,16 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 * [Storage Migration to live migrate VMs to different storage provider](https://github.com/harvester/harvester/issues/8285)
 * [Reduce Longhorn resource reservations when using 3rd party storage](https://github.com/harvester/harvester/issues/7867)
 * [Hotplug for CD-ROM](https://github.com/harvester/harvester/issues/8283)
-* [Protect Workload Uptimes With Probes, Watchdog And Disruption Budget](https://github.com/harvester/harvester/issues/9523)
 * [Pod Security Admission (PSA) Integration](https://github.com/harvester/harvester/issues/8196)
 * [Backup and restore through harvester-csi-driver in guest cluster](https://github.com/harvester/harvester/issues/2661)
 * [Notify User List of VMs Pending Restart](https://github.com/harvester/harvester/issues/8411)
 * [CPU Masking for VM Live Migration](https://github.com/harvester/harvester/issues/3015)
 * [UI for VPC network topology](https://github.com/harvester/harvester/issues/9748)
 * [Add more Harvester RBAC roles in Rancher](https://github.com/harvester/harvester/issues/7909)
-* [Load balancers on non-management interfaces for guest clusters](https://github.com/harvester/harvester/issues/5486)
 * [Improvements to default port settings, and abilty to whitelist/blacklist](https://github.com/harvester/harvester/issues/5681)
-* [Terraform: support reserved memory settings](https://github.com/harvester/harvester/issues/5764)
-
+* [[FEATURE] Support Layer 3 connectivity on user defined cluster network to act as underlay](https://github.com/harvester/harvester/issues/7834)
+* [[ENHANCEMENT] Improve the non-wwn device operations](https://github.com/harvester/harvester/issues/6261)
+* [[FEATURE] SUSE Observability Stack Pack](https://github.com/harvester/harvester/issues/8282)
 
 # Planned Release
 
