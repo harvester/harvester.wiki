@@ -22,7 +22,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
   * Kube-OVN - v1.15
   * SLE Micro - v6.x (TBD)
   * CDI
-* [New Upgrade Manager](https://github.com/harvester/harvester/issues/7112)
+* [New Upgrade Manager](https://github.com/harvester/harvester/issues/7112) - _**Experimental**_
 * [Bump base OS to SL Micro 6.2](https://github.com/harvester/harvester/issues/9342)
 * [Storage Migration to live migrate VMs to different storage provider](https://github.com/harvester/harvester/issues/8285)
 * [Reduce Longhorn resource reservations when using 3rd party storage](https://github.com/harvester/harvester/issues/7867)
