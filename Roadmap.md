@@ -34,9 +34,9 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 * [UI for VPC network topology](https://github.com/harvester/harvester/issues/9748)
 * [Add more Harvester RBAC roles in Rancher](https://github.com/harvester/harvester/issues/7909)
 * [Improvements to default port settings, and abilty to whitelist/blacklist](https://github.com/harvester/harvester/issues/5681) - v1.8.1
-* [[FEATURE] Support Layer 3 connectivity on user defined cluster network to act as underlay](https://github.com/harvester/harvester/issues/7834)
-* [[ENHANCEMENT] Improve the non-wwn device operations](https://github.com/harvester/harvester/issues/6261)
-* [[FEATURE] SUSE Observability Stack Pack](https://github.com/harvester/harvester/issues/8282)
+* [Support Layer 3 connectivity on user defined cluster network to act as underlay](https://github.com/harvester/harvester/issues/7834)
+* [Improve the non-wwn device operations](https://github.com/harvester/harvester/issues/6261)
+* [SUSE Observability Stack Pack](https://github.com/harvester/harvester/issues/8282)
 
 # Planned Release
 
