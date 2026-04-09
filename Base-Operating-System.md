@@ -4,6 +4,7 @@ Harvester's base operating system is derived from [SUSE Linux Micro](https://www
 
 | Harvester Version | Container Image |
 | ----------------- | --------------- |
+| v1.8.x            | [registry.suse.com/suse/sl-micro/6.2/baremetal-os-container:latest](https://registry.suse.com/repositories/suse-sl-micro-6-2-baremetal-os-container) 
 | v1.7.x            | [registry.suse.com/suse/sl-micro/6.1/baremetal-os-container:latest](https://registry.suse.com/repositories/suse-sl-micro-6-1-baremetal-os-container) |
 | v1.6.x            | [registry.suse.com/suse/sle-micro/5.5:latest](https://registry.suse.com/repositories/suse-sle-micro-5-5) |
 | v1.5.x            | [registry.suse.com/suse/sle-micro/5.5:latest](https://registry.suse.com/repositories/suse-sle-micro-5-5) |
