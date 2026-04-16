@@ -1,6 +1,7 @@
 # Releases
 
-* [Harvester v1.7.0](#harvester-v160) - December 2025
+* [Harvester v1.7.1](#harvester-v171) - February 2026
+* [Harvester v1.7.0](#harvester-v170) - December 2025
 * [Harvester v1.6.1](#harvester-v161) - October 2025
 * [Harvester v1.6.0](#harvester-v160) - August 2025
 * [Harvester v1.5.1](#harvester-v151) - June 2025
@@ -26,15 +27,27 @@
 * [Harvester v0.3.0](#harvester-v100) - October 2021
 * [Harvester v0.2.0](#harvester-v100) - April 2021
 
+## Harvester v1.7.1
+* [Release Notes](https://github.com/harvester/harvester/releases/tag/v1.7.1)
+* Dependent Component Upgrade
+  * CDI - 1.62.0
+  * K8s - RKE2 v1.34
+  * Longhorn - v1.10.2
+  * Rancher - v2.13.1
+  * KubeVirt - v1.6.3
+  * Kube-OVN - 1.14.10
+  * SL Micro - v6.1
+
 ## Harvester v1.7.0
 * [Release Notes](https://github.com/harvester/harvester/releases/tag/v1.7.0)
 * Dependent Component Upgrade
+  * CDI - 1.62.0
   * K8s - RKE2 v1.34
   * Longhorn - v1.10.1
   * Rancher - v2.13.0
   * KubeVirt - v1.6.3
   * Kube-OVN - 1.14.10
-  * SLE Micro - v6.1
+  * SL Micro - v6.1
 * Highlights moved from the [Roadmap Page](https://github.com/harvester/harvester/wiki/Roadmap) on release (see the [release notes](https://github.com/harvester/harvester/releases/tag/v1.7.0) for full list of Features, Enhancements, and Bug Fixes)
   * [Containerized Upgrade Repo](https://github.com/harvester/harvester/issues/7101)
   * [Automatic VM Workload Rebalancing](https://github.com/harvester/harvester/issues/2311)
