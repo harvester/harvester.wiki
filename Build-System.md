@@ -48,8 +48,8 @@ MK_REPO_ID               := $(shell echo -n "$(ROOT)$$(cat /etc/machine-id 2>/de
 # shared docker build flags
 DOCKER_BUILD = docker build \
     --progress=$(MK_DOCKER_PROGRESS) \
-    --build-arg MK_BUILDER_IMAGE \
     --build-arg MK_REPO_ID \
+    --build-arg MK_HOST_ARCH \
     -f $(ROOT)/Dockerfile $(ROOT)
 ```
 
@@ -91,7 +91,7 @@ One file, multiple stages. The stage hierarchy:
                │
          prepare-addons
 ```
-`prepare-addons` inherits from `builder` instead of `base` because it clones the harvester add-ons into `/dist/` rather than working with the harvester source tree.
+`prepare-addons` inherits from `builder` instead of `base` because it clones the harvester add-ons into `/dist/` rather than working with the harvester source tree. Artifact extraction is handled by `scripts/prepare-addons` (a host-side script): it runs `docker build --target prepare-addons` to build and tag the image, then extracts outputs via `docker create` + `docker cp`. The `--output type=local` approach is defined in the Dockerfile but currently commented out in the Makefile.
 
 ### BuildKit cache mounts
 
@@ -104,6 +104,23 @@ RUN --mount=type=cache,target=/go/pkg/mod,id=harvester-go-mod-${MK_REPO_ID} \
 ```
 
 These caches persist across builds and are isolated per repo checkout. `generate-manifest` skips them (it runs `controller-gen`, not the Go compiler).
+
+#### Secret mount for `CODECOV_TOKEN`
+
+The `test` stage uses a BuildKit secret mount rather than an env var for the Codecov token. When `CODECOV_TOKEN` is set on the host, Make passes extra flags:
+
+```makefile
+$(DOCKER_BUILD) $(if $(CODECOV_TOKEN),--secret id=codecov_token_$(MK_REPO_ID)$(comma)env=CODECOV_TOKEN --no-cache-filter=test) --target test
+```
+
+`$(comma)` is a variable holding a literal `,` — necessary because Make's `$(if ...)` function treats raw commas as argument separators. `--no-cache-filter=test` forces the test stage to always rerun when a token is supplied (so coverage is uploaded on every invocation, not served from cache).
+
+Inside the Dockerfile the secret is consumed as:
+
+```dockerfile
+RUN --mount=type=secret,id=codecov_token_${MK_REPO_ID},env=CODECOV_TOKEN \
+    ./scripts/test
+```
 
 ---
 
@@ -147,9 +164,32 @@ build: $(ROOT)/bin
 
 The `--output type=local,dest=<path>` flag extracts the scratch stage contents to the host. No `docker cp` needed.
 
-### DinD stage — needs Docker socket at runtime
+### Standard stage variant — stages that need a git context
 
-Targets like `test-integration` and `build-iso` need the Docker socket and cannot use `docker build` RUN steps for the actual work. The Dockerfile stage is left **empty** (just establishes the image), and the real execution happens via `docker run`:
+`validate-ci` (dirty-check after `go generate`) and `generate-openapi` need `git diff` to detect changes. Since the container has no real git history, these stages bootstrap a dummy repository before the main script:
+
+```dockerfile
+# ---- validate-ci ----
+FROM base AS validate-ci
+ARG MK_REPO_ID
+
+RUN git config --global user.email "ci@example.com" && \
+    git config --global user.name "ci" && \
+    git init 2>/dev/null && git add . && git commit -q -m "commit for validate-ci"
+
+RUN --mount=type=cache,... \
+    ./scripts/validate-ci
+```
+
+`generate-openapi` follows the same pattern and produces two output files:
+
+```dockerfile
+FROM scratch AS generate-openapi-output
+COPY --from=generate-openapi /go/src/github.com/harvester/harvester/api/openapi-spec/swagger.json /api/openapi-spec/swagger.json
+COPY --from=generate-openapi /go/src/github.com/harvester/harvester/scripts/known-api-rule-violations.txt /scripts/known-api-rule-violations.txt
+```
+
+### DinD stage — needs Docker socket at runtimeTargets like `test-integration` and `build-iso` need the Docker socket and cannot use `docker build` RUN steps for the actual work. The Dockerfile stage is left **empty** (just establishes the image), and the real execution happens via `docker run`:
 
 ```dockerfile
 # ---- test-integration ----
@@ -189,7 +229,11 @@ trap cleanup EXIT
 docker run --privileged \
     --name "${CONTAINER_NAME}" \
     -v /var/run/docker.sock:/var/run/docker.sock \
+    ${HARVESTER_INSTALLER_REPO:+--env HARVESTER_INSTALLER_REPO="$HARVESTER_INSTALLER_REPO"} \
     ${HARVESTER_INSTALLER_REF:+--env HARVESTER_INSTALLER_REF="$HARVESTER_INSTALLER_REF"} \
+    ${RKE2_IMAGE_REPO:+--env RKE2_IMAGE_REPO="$RKE2_IMAGE_REPO"} \
+    ${USE_LOCAL_IMAGES:+--env USE_LOCAL_IMAGES="$USE_LOCAL_IMAGES"} \
+    ${REPO:+--env REPO="$REPO"} \
     "${MK_ISO_BUILDER_IMAGE}" \
     ./scripts/build-iso
 
@@ -217,12 +261,15 @@ build-iso:
 | Variable | Default | Purpose |
 |---|---|---|
 | `MK_REPO_ID` | _(computed)_ | 8-char hash isolating caches per checkout |
+| `MK_HOST_ARCH` | _(computed)_ | Host arch (`amd64`/`arm64`), selects arch-specific tool downloads in `builder` |
 | `MK_ADDONS_IMAGE` | `harvester-addons:$(MK_REPO_ID)` | Addons cache image |
 | `MK_ISO_BUILDER_IMAGE` | `harvester-iso-builder:$(MK_REPO_ID)` | ISO builder image |
 | `MK_DOCKER_PROGRESS` | `plain` | BuildKit progress display (`auto`, `plain`) |
 | `HARVESTER_ADDONS_VERSION` | `main` | Branch to clone for addons |
 | `HARVESTER_INSTALLER_REPO` | _(empty)_ | Override installer git URL for `build-iso` |
 | `HARVESTER_INSTALLER_REF` | _(empty)_ | Override installer branch/tag for `build-iso` |
+| `HARVESTER_UI_VERSION` | _(empty)_ | Override Harvester UI version bundled in the image |
+| `HARVESTER_UI_PLUGIN_BUNDLED_VERSION` | _(empty)_ | Override Harvester UI plugin version bundled in the image |
 | `RKE2_IMAGE_REPO` | _(empty)_ | Override RKE2 image repo |
 | `USE_LOCAL_IMAGES` | _(empty)_ | Use locally cached images in ISO build |
 | `REPO` | _(empty)_ | Docker registry prefix for packaged images |
