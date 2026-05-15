@@ -11,17 +11,16 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 # Upcoming Releases
 
 ## Harvester v1.8
-**ETA:** April 2026 (v1.8.0)
 > [!Important]
 > The scope has not been finalized yet. The items below are tentatively planned for the release.
 * Dependent Component Upgrade
-  * K8s - RKE2 v1.35
-  * Longhorn - v1.11
-  * Rancher - v2.14
-  * KubeVirt - v1.7
-  * Kube-OVN - v1.15
-  * SLE Micro - v6.x (TBD)
-  * CDI
+  * K8s - RKE2 v1.35.2
+  * Longhorn - v1.11.1
+  * Rancher - v2.14.0
+  * KubeVirt - v1.7.0
+  * Kube-OVN - v1.15.4
+  * SLE Micro - v6.2
+  * CDI - 1.62.0
 * [New Upgrade Manager](https://github.com/harvester/harvester/issues/7112) - _**Experimental**_
 * [Bump base OS to SL Micro 6.2](https://github.com/harvester/harvester/issues/9342)
 * [Storage Migration to live migrate VMs to different storage provider](https://github.com/harvester/harvester/issues/8285)
