@@ -13,7 +13,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 ## Harvester v1.8.1
 **ETA:** June 2026 (v1.8.1)
 > [!Important]
-> The scope has not been finalized yet. The items below are tentatively planned for the release.
+> 1.8.1 is the prime version and is primarily a bug fix and security patch rollup. See the release notes for details of all issues patched.
 * Dependent Component Upgrade
   * K8s - RKE2 v1.35
   * Longhorn - v1.11
@@ -29,7 +29,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 ## Harvester v1.7.2
 **ETA:** Planning (v1.7.2)
 > [!Important]
-> The scope has not been finalized yet. The items below are tentatively planned for the release.
+> 1.7.2 is a patch version is a security patch release. See the release notes for details of all issues patched.
 * Dependent Component Upgrade
   * K8s - RKE2 v1.34
   * Longhorn - v1.10
