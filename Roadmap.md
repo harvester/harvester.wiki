@@ -71,8 +71,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 * [Improve iSCSI & FC storage setup UX](https://github.com/harvester/harvester/issues/8284)
 * [Enhance Hardening guide including CIS and PSA](https://github.com/harvester/harvester/issues/9763)
   
-  
-  ## Harvester v1.10
+## Harvester v1.10
 **ETA:** December 2026 (v1.9.0)
 > [!Important]
 > The scope has not been finalized yet. The items below are tentatively planned for the release.
