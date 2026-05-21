@@ -50,7 +50,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
   * KubeVirt - v1.8
   * Kube-OVN - v1.16
   * SLE Micro - v6.2
-* [Cluster API (CAPI) provider for Harvester](https://github.com/harvester/harvester/issues/8850)
+* [Guest Cluster API (CAPI) provider for Harvester](https://github.com/harvester/harvester/issues/8850)
 * [UX/UI for new VM migration tool](https://github.com/harvester/harvester/issues/10417)
 * [Harvester MCP server for Rancher Liz integration](https://github.com/harvester/harvester/issues/10373)
 * [Support installation with IPv6 addresses](https://github.com/harvester/harvester/issues/9812)
