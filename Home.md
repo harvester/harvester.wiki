@@ -31,6 +31,7 @@ We welcome and appreciate all contributions, including issue reporting, document
 
 # Performance Benchmarks
 
+- [[Tuning Windows VM Performance]]
 - [[Harvester Performance Result]]
 
 # Development Resources
