@@ -14,10 +14,10 @@ Overlay Subnets | 🧪 | 🧪 | 🧪| ✅ | ✅
 VPC | 🧪 | 🧪 | 🧪 | ✅ | ✅
 VPC Peering | 🧪 | 🧪 | 🧪 | ✅ | ✅
 DHCP | ❌ | ❌ | 🧪 | ✅ | ✅
-Static IP Assignment | ❌   | ❌  | ❌  | ✅ | ✅
+Static IP Assignment | ❌   | ❌  | ❌  | 🧪 | ✅
 VM-to-VM L2 Connectivity | 🧪 | 🧪 | 🧪 | ✅ | ✅
 VM-to-VM L3 Connectivity | 🧪 | 🧪 | 🧪 | ✅ | ✅
-Underlay Networking (Non Vxlan)| ❌ | ❌ | ❌ | 🧪 | ✅
+Underlay Networking (Non VxLAN)| ❌ | ❌ | ❌ | 🧪 | ✅
 Non-Mgmt Cluster Network as Underlay| ❌ | ❌ | ❌ | 🧪 | ✅
 IPv6 / Dual Stack | ❌  | ❌  | ❌  | ❌  | 🚧
 
@@ -36,6 +36,7 @@ Inbound Access to Overlay VMs | ❌ | ❌ | ❌ | 🧪 | ✅
 Feature | v1.6 | v1.7 | v1.8 | v1.9 | Future
 -- | -- | -- | -- | -- | --
 VM Creation on Overlay Networks | 🧪 | 🧪 | 🧪 | ✅ | ✅
+VM Creation on Underlay Networks | ❌ | ❌ | ❌ | 🧪 | ✅
 Live Migration Support | ❌ | ❌ | ❌ | 🧪 | ✅
 
 ## Security and Network Isolation
@@ -45,8 +46,8 @@ Private Subnets | 🧪 | 🧪 | 🧪 | ✅ | ✅
 Tenant Isolation | 🧪 | 🧪 | 🧪 | ✅ | ✅
 Network Policies | 🧪 | 🧪 | 🧪 | ✅ | ✅
 Subnet ACLs      | 🧪 | 🧪 | 🧪 | ✅ | ✅
-Underlay (Non Vxlan) ACLs | ❌ | ❌ | ❌ | 🧪 | ✅
-Microsegmentation | 🧪 | 🧪 | 🧪 | ✅ | ✅
+Underlay ACLs | ❌ | ❌ | ❌ | 🧪 | ✅
+Micro-segmentation | 🧪 | 🧪 | 🧪 | ✅ | ✅
 
 ## Rancher Integration
 Feature | v1.6 | v1.7 | v1.8 | v1.9 | Future
