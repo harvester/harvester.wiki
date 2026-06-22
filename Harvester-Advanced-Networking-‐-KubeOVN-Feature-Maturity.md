@@ -47,6 +47,7 @@ Subnet ACLs      | 🧪 | 🧪 | 🧪 | ✅ | ✅
 Underlay (Non Vxlan) ACLs | ❌ | ❌ | ❌ | 🧪 | ✅
 Microsegmentation | 🧪 | 🧪 | 🧪 | ✅ | ✅
 
+
 ## Advanced Features
 Feature | v1.6 | v1.7 | v1.8 | v1.9 | Future
 -- | -- | -- | -- | -- | --
@@ -56,8 +57,3 @@ Traffic Mirroring | ❌ | ❌ | ❌ | ❌ | ❌
 Multi-Cluster Networking | ❌ | ❌ | ❌ | ❌ | ❌
 BGP Integration (No NAT) | ❌ | ❌ | ❌ | ❌ | 🚧
 VPC Egress Gateway | ❌ | ❌ | ❌ | ❌ | 🚧
-
-
-
-
-
