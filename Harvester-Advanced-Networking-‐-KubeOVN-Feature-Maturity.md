@@ -17,6 +17,7 @@ DHCP | ❌ | ❌ | 🧪 | ✅ | ✅
 Static IP Assignment | ❌   | ❌  | ❌  | ✅ | ✅
 VM-to-VM L2 Connectivity | 🧪 | 🧪 | 🧪 | ✅ | ✅
 VM-to-VM L3 Connectivity | 🧪 | 🧪 | 🧪 | ✅ | ✅
+Underlay Networking (Non Vxlan)| ❌ | ❌ | ❌ | 🧪 | ✅
 IPv6 / Dual Stack | ❌  | ❌  | ❌  | ❌  | 🚧
 
 ## External Connectivity
@@ -43,7 +44,18 @@ Private Subnets | 🧪 | 🧪 | 🧪 | ✅ | ✅
 Tenant Isolation | 🧪 | 🧪 | 🧪 | ✅ | ✅
 Network Policies | 🧪 | 🧪 | 🧪 | ✅ | ✅
 Subnet ACLs      | 🧪 | 🧪 | 🧪 | ✅ | ✅
+Underlay (Non Vxlan) ACLs | ❌ | ❌ | ❌ | 🧪 | ✅
 Microsegmentation | 🧪 | 🧪 | 🧪 | ✅ | ✅
+
+## Advanced Features
+Feature | v1.6 | v1.7 | v1.8 | v1.9 | Future
+-- | -- | -- | -- | -- | --
+Load Balancer | ❌ | ❌ | ❌ | ❌ | 🚧
+QoS Policies | ❌ | ❌ | ❌ | ❌ | ❌
+Traffic Mirroring | ❌ | ❌ | ❌ | ❌ | ❌
+Multi-Cluster Networking | ❌ | ❌ | ❌ | ❌ | ❌
+BGP Integration (No NAT) | ❌ | ❌ | ❌ | ❌ | 🚧
+VPC Egress Gateway | ❌ | ❌ | ❌ | ❌ | 🚧
 
 
 
