@@ -18,6 +18,7 @@ Static IP Assignment | ❌   | ❌  | ❌  | ✅ | ✅
 VM-to-VM L2 Connectivity | 🧪 | 🧪 | 🧪 | ✅ | ✅
 VM-to-VM L3 Connectivity | 🧪 | 🧪 | 🧪 | ✅ | ✅
 Underlay Networking (Non Vxlan)| ❌ | ❌ | ❌ | 🧪 | ✅
+Non-Mgmt Cluster Network as Underlay| ❌ | ❌ | ❌ | 🧪 | ✅
 IPv6 / Dual Stack | ❌  | ❌  | ❌  | ❌  | 🚧
 
 ## External Connectivity
