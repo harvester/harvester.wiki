@@ -47,6 +47,11 @@ Subnet ACLs      | 🧪 | 🧪 | 🧪 | ✅ | ✅
 Underlay (Non Vxlan) ACLs | ❌ | ❌ | ❌ | 🧪 | ✅
 Microsegmentation | 🧪 | 🧪 | 🧪 | ✅ | ✅
 
+## Rancher Integration
+Feature | v1.6 | v1.7 | v1.8 | v1.9 | Future
+-- | -- | -- | -- | -- | --
+Guest clusters using Underlay Networks (default VPC) | ❌ | ❌ | ❌ | 🧪 | ✅
+Guest clusters using Overlay Networks (custom VPC) | ❌ | ❌ | ❌ | 🧪 | ✅
 
 ## Advanced Features
 Feature | v1.6 | v1.7 | v1.8 | v1.9 | Future
