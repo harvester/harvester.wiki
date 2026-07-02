@@ -156,6 +156,8 @@ make image-cache-show    # print cache state
 make image-cache-debug   # open a shell with the cache volume mounted at /image-caches
 ```
 
+For more details, check the [design doc](https://github.com/bk201/harvester/blob/wip-buildx-installer-doc/kf/iso-build.md#7-image-cache-management) here.
+
 **Reuse locally available `:master-head` images**
 
 On the master branch, many dependency images use the `master-head` tag and are re-pulled on every ISO build by design, since they can change frequently. If you don't need the latest version, set `USE_LOCAL_IMAGES=master-head` to skip pulling and reuse any locally present image with that tag instead.
