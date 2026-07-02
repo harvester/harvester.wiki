@@ -195,3 +195,5 @@ The following paragraph explains the above environments in more detail.
     - If you are a component owner and want to test your component integration, you must not use this feature.
 
 ### For stable branches before v1.9
+
+Check [[Speed up Harvester ISO build]].
