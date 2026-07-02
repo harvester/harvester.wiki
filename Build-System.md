@@ -8,7 +8,7 @@ Harvester's build system uses **GNU Make + Docker BuildKit**. Every build target
 
 ## Quick start
 
-```test
+```text
 make                  # build binaries, run tests, package all images (default)
 make build            # compile harvester, harvester-webhook, upgrade-helper
 make build-installer  # compile harvester-installer
