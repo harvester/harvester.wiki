@@ -1,9 +1,5 @@
-**NOTE** **WIP with https://github.com/harvester/harvester/pull/10477**
-
-**NOTE** **WIP with https://github.com/harvester/harvester/pull/10477**
-
-**NOTE** **WIP with https://github.com/harvester/harvester/pull/10477**
-
+> [!NOTE]
+> The following doc applies to the `master` and stable branches >= `v1.9`.
 
 
 # Build System
@@ -12,9 +8,10 @@ Harvester's build system uses **GNU Make + Docker BuildKit**. Every build target
 
 ## Quick start
 
-```bash
+```test
 make                  # build binaries, run tests, package all images (default)
 make build            # compile harvester, harvester-webhook, upgrade-helper
+make build-installer  # compile harvester-installer
 make test             # run unit tests
 make package-all      # build all container images
 make validate         # run linters
@@ -25,8 +22,6 @@ make generate-manifest  # regenerate CRD manifest templates
 make generate-openapi   # regenerate OpenAPI/Swagger spec
 ```
 
-Pass `CODECOV_TOKEN=<token>` to upload coverage after `make test`.
-
 ---
 
 ## Architecture
@@ -34,7 +29,8 @@ Pass `CODECOV_TOKEN=<token>` to upload coverage after `make test`.
 ```
 Makefile                      ← orchestrates everything
 Dockerfile                    ← one stage per build target
-scripts/<name>                ← scripts that run INSIDE the container. Except for package scripts.
+scripts/<name>                ← scripts that run INSIDE the container
+scripts/package*              ← scripts that package Docker images
 scripts/mk-<name>             ← host-side helpers for DinD targets
 ```
 
@@ -78,7 +74,7 @@ One file, multiple stages. The stage hierarchy:
 ```
            builder  (essential tool chains and binaries)
               │
-    base   (COPY . . — includes .git)
+    base   (COPY . . — exclude .git)
              /   \
       build   validate  validate-ci  test  ...
 ```
@@ -104,23 +100,6 @@ RUN --mount=type=cache,target=/go/pkg/mod,id=harvester-go-mod-${MK_REPO_ID} \
 ```
 
 These caches persist across builds and are isolated per repo checkout. `generate-manifest` skips them (it runs `controller-gen`, not the Go compiler).
-
-#### Secret mount for `CODECOV_TOKEN`
-
-The `test` stage uses a BuildKit secret mount rather than an env var for the Codecov token. When `CODECOV_TOKEN` is set on the host, Make passes extra flags:
-
-```makefile
-$(DOCKER_BUILD) $(if $(CODECOV_TOKEN),--secret id=codecov_token_$(MK_REPO_ID)$(comma)env=CODECOV_TOKEN --no-cache-filter=test) --target test
-```
-
-`$(comma)` is a variable holding a literal `,` — necessary because Make's `$(if ...)` function treats raw commas as argument separators. `--no-cache-filter=test` forces the test stage to always rerun when a token is supplied (so coverage is uploaded on every invocation, not served from cache).
-
-Inside the Dockerfile the secret is consumed as:
-
-```dockerfile
-RUN --mount=type=secret,id=codecov_token_${MK_REPO_ID},env=CODECOV_TOKEN \
-    ./scripts/test
-```
 
 ---
 
