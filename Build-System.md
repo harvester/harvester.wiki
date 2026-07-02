@@ -1,5 +1,6 @@
 > [!NOTE]
 > The following doc applies to the `master` branch and stable branches >= `v1.9`.
+> The build system discussed on this page is implemented in the harvester/harvester repo and most harvester components.
 
 
 # Build System
