@@ -1,5 +1,5 @@
 > [!NOTE]
-> The following doc applies to the `master` and stable branches >= `v1.9`.
+> The following doc applies to the `master` branch and stable branches >= `v1.9`.
 
 
 # Build System
