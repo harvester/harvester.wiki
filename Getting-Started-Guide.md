@@ -27,7 +27,7 @@ You need a Linux box with common development software installed. The following a
     make build-installer
     ```
     
-    This created major harvester executables under the `./bin` directory.
+    This creates major harvester executables under the `./bin` directory.
     
     ```
     ls ./bin
@@ -37,7 +37,7 @@ You need a Linux box with common development software installed. The following a
 
 ## Build Harvester images
 
-In general, harvester images that contain the executable from the previous step are what you need. Since you need to run the software in Kubernetes.
+In general, harvester images that contain the executable from the previous step are what you need to run the software in Kubernetes.
 
 - Build Harvester images
     
@@ -59,7 +59,7 @@ In general, harvester images that contain the executable from the previous step 
     
     ```
     # Assume your own Dockerhub repo is `user`
-    # First ensure you already loggined to Dockerhub
+    # First ensure you already logged in to Dockerhub
     # Run the following command to build and push images in one shot
     
     REPO=user PUSH=true make package-all
@@ -91,7 +91,7 @@ A Harvester installation ISO is a boot medium that contains everything to instal
     REPO=192.168.2.133:5000/rancher PUSH=true make build-iso
     ```
     
-- This will creates Harvester ISOs and other artifacts under the `./dist/artifacts` directory.
+- This creates Harvester ISOs and other artifacts under the `./dist/artifacts` directory.
     
     ```
     $ ls dist/artifacts -1
@@ -119,7 +119,7 @@ tl;dr, you can speed up ISO builds with the command:
 ```
 # first push images
 
-REPO=192.168.2.133:5000/rancher PUSH=true package-all 
+REPO=192.168.2.133:5000/rancher PUSH=true make package-all 
 
 # build ISO
 
@@ -134,7 +134,7 @@ The following paragraph explains the above environments in more detail.
 
 - Disable network installation ISO
     - You can skip the `harvester-*-net-install.iso` by setting the `DISABLE_BUILD_NET_INSTALL_ISO` environment variable to `true`
-- Use an local HTTP server that host RKE2 artifacts
+- Use a local HTTP server that hosts RKE2 artifacts
     - You can ask the build script to download RKE2 artifact from a local HTTP server by setting the `RKE2_IMAGE_REPO` environment variable:
         
         ```
@@ -166,8 +166,8 @@ The following paragraph explains the above environments in more detail.
         
 - Use a named volume to cache image tarballs. This is enabled by default.
     - Harvester images and dependency images are packaged in zstd-compressed tarballs. In most development scenario, dependency are not changed.
-    - We introduce a cache mechanism in `v1.9` that cache image taballs from image-list files’s contents. For example, Rancher images are listed in [the file](https://github.com/harvester/harvester/blob/master/scripts/images/rancher-images.txt). If the file doesn’t change, we don’t need to re-pull all Rancher images, save them from Docker daemon, and compress them to a zstd tarball again.
-    - The cache mechanism are controlled by the [following environment variables](https://github.com/harvester/harvester/blob/eec2869de8c9b83a289786b23d057dc324fce481/Makefile#L55-L65):
+    - We introduce a cache mechanism in `v1.9` that cache image tarballs from image-list files’s contents. For example, Rancher images are listed in [the file](https://github.com/harvester/harvester/blob/master/scripts/images/rancher-images.txt). If the file doesn’t change, we don’t need to re-pull all Rancher images, save them from Docker daemon, and compress them to a zstd tarball again.
+    - The cache mechanism is controlled by the [following environment variables](https://github.com/harvester/harvester/blob/eec2869de8c9b83a289786b23d057dc324fce481/Makefile#L55-L65):
         - `MK_IMAGE_CACHE_BYPASS` : set to `1` to disable the cache. This is not set by default (Cache is always **enabled.**)
         - `MK_IMAGE_CACHE_VERIFY` : set to `0` to disable cache checksum verification. This is set to 1 by default.
         - `MK_IMAGE_CACHE_MAX_ITEMS` : max cached entries per category. For each category, the cache volume will store up to `N` tarballs. For example, if you have 5 different rancher image lists, 5 different corresponding tarballs will be cached. If you change the list again, the oldest tarball stored in the cache will be purged. This is set to 5 by default.
@@ -176,7 +176,7 @@ The following paragraph explains the above environments in more detail.
         - You can clean all tarballs with the command
             
             ```
-            image-cache-clean
+            make image-cache-clean
             ```
             
         - You can use these shortcut to examine the cache files:
@@ -191,7 +191,7 @@ The following paragraph explains the above environments in more detail.
             ```
             
 - Use local-available `:master-head` images
-    - For master branch, we have many dependency images use the `master-head` tag, these images are already re-pulled when building an ISO. This is intentional, because dependency might change very often. If you don’t care about the change and want to skip the pulling if a corresponding image already exist, you can set `USE_LOCAL_IMAGES` variable to `master-head` . Next time, if the build script find there is already an `rancher/harvester-network-controller:master-head` image exists, it will simply reuse and package it.
+    - For master branch, we have many dependency images using the `master-head` tag, these images are already re-pulled when building an ISO. This is intentional, because dependency might change very often. If you don’t care about the change and want to skip the pulling if a corresponding image already exists, you can set `USE_LOCAL_IMAGES` variable to `master-head` . Next time, if the build script finds there is already an `rancher/harvester-network-controller:master-head` image exists, it will simply reuse and package it.
     - If you are a component owner and want to test your component integration, you must not use this feature.
 
 ### For stable branches before v1.9
