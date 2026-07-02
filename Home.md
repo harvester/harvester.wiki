@@ -46,8 +46,9 @@ We welcome and appreciate all contributions, including issue reporting, document
 
 ## Build & Development
 
-- [[Getting Started Guide]]
-- [[Build System]]
+- [[Getting Started Guide]] - How to build harvester images and ISO
+- [[Installer Contribution Routing]] - Where to contribute installer changes for v1.9+ branches and branches before v1.9
+- [[Build System]] - Introduce the buildx + Makefile mechanism
 - [[Development Image]]
 - [[Build OCI and ISO images]]
 - [[Speed up Harvester ISO build]]
