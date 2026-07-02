@@ -1,5 +1,6 @@
 # Releases
 
+* [Harvester v1.8.1](#harvester-v181) - June 2026
 * [Harvester v1.8.0](#harvester-v180) - April 2026
 * [Harvester v1.7.1](#harvester-v171) - February 2026
 * [Harvester v1.7.0](#harvester-v170) - December 2025
