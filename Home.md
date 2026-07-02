@@ -46,7 +46,7 @@ We welcome and appreciate all contributions, including issue reporting, document
 
 ## Build & Development
 
-- [[Getting Started]]
+- [[Getting Started Guide]]
 - [[Build System]]
 - [[Development Image]]
 - [[Build OCI and ISO images]]
