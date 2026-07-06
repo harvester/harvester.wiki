@@ -7,7 +7,7 @@
 
 ❌   Not Supported 
 
-⏳ Planned for next release
+⏳ Planned for next release (v1.10)
 ## Core Networking
 Feature | v1.6 | v1.7 | v1.8 | v1.9 | ETA
 -- | -- | -- | -- | -- | --
