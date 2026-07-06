@@ -13,7 +13,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 ## Harvester v1.7.2
 **ETA:** July (v1.7.2)
 > [!Important]
-> 1.7.2 is a patch version is a security patch release. See the release notes for details of all issues patched.
+> 1.7.2 is a patch version and a security patch release. See the release notes for details of all issues patched.
 * Dependent Component Upgrade
   * K8s - RKE2 v1.34
   * Longhorn - v1.10
@@ -24,6 +24,19 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
   * CDI - 1.64.0
 
 # Planned Release
+
+## Harvester v1.8.2
+**ETA:** July (v1.8.2)
+> [!Important]
+> 1.7.2 is a patch version and a security patch release. See the release notes for details of all issues patched.
+* Dependent Component Upgrade
+  * K8s - RKE2 v1.35
+  * Longhorn - v1.11
+  * Rancher - v2.14
+  * KubeVirt - v1.7.4
+  * Kube-OVN - v1.15
+  * SLE Micro - v6.2
+  * CDI - 1.64.0
 
 ## Harvester v1.9
 **ETA:** August 2026 (v1.9.0)
