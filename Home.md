@@ -57,6 +57,7 @@ We welcome and appreciate all contributions, including issue reporting, document
 - [[Replace KubeVirt Virt controller and other KubeVirt component images]]
 - [[Leveraging Rancher logging for Collecting Upgrade related Logs]]
 - [[Upgrading from an unsupported version]]
+- [[Release Guide]]
 
 ## DevOps
 
