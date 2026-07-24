@@ -35,7 +35,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 ## Harvester v1.9
 **ETA:** August 2026 (v1.9.0)
 > [!Important]
-> The items below are tentatively planned for the release.
+> The items below are tentatively planned for release.
 * Dependent Component Upgrade
   * K8s - RKE2 v1.36
   * Longhorn - v1.12
@@ -44,15 +44,11 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
   * Kube-OVN - v1.16
   * SLE Micro - v6.2
   * CDI - 1.64.0
-* [Guest Cluster API (CAPI) provider for Harvester](https://github.com/harvester/harvester/issues/8850)
 * [UX/UI for new VM migration tool](https://github.com/harvester/harvester/issues/10417)
 * [Harvester MCP server for Rancher Liz integration](https://github.com/harvester/harvester/issues/10373)
-* [Support installation with IPv6 addresses](https://github.com/harvester/harvester/issues/9812)
 * [Graduate bare-metal container workload support to GA](https://github.com/harvester/harvester/issues/5820)
-* [Longhorn v2 data engine integration **Preview**](https://github.com/harvester/harvester/issues/9960)
-* [Reduce hardware requirements for installs using 3rd party software for VMs](https://github.com/harvester/harvester/issues/9098)
+* [Longhorn v2 data engine integration **Preview**](https://github.com/harvester/harvester/issues/9960) [planned for 1.9.1]
 * [Unified backup and restore interface framework](https://github.com/harvester/harvester/issues/9135)
-* Multiple Load Balancer improvements
 * [Standardize process for partners/customer to deploy and update extra kernel modules/packages/component images](https://github.com/harvester/harvester/issues/10418)
 * [Prevent started VM after cloning or snapshotting](https://github.com/harvester/harvester/issues/10422)
 * [Provide identity to running VMs via Kubernetes Service accounts](https://github.com/harvester/harvester/issues/10426)
@@ -60,15 +56,14 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 * [Allow changing the VM's name](https://github.com/harvester/harvester/issues/10423)
 * [Install to maintenance mode](https://github.com/harvester/harvester/issues/4424)
 * [Show mgmt NICs in the UI, MTU and Interfaces](https://github.com/harvester/harvester/issues/6110)
-* [Compliant with CIS Linux security guidelines](https://github.com/harvester/harvester/issues/2392)
 * [Support vGPU's with container workloads](https://github.com/harvester/harvester/issues/5321)
-* [Improve iSCSI & FC storage setup UX](https://github.com/harvester/harvester/issues/8284)
-* [Enhance Hardening guide including CIS and PSA](https://github.com/harvester/harvester/issues/9763)
+* [Compliant with CIS Linux security guidelines](https://github.com/harvester/harvester/issues/2392) [under review]
+* [Enhance Hardening guide including CIS and PSA](https://github.com/harvester/harvester/issues/9763) [under review]
   
 ## Harvester v1.10
 **ETA:** December 2026 (v1.9.0)
 > [!Important]
-> The scope has not been finalized yet. The items below are tentatively planned for the release.
+> The scope has not been finalized yet. The items below are tentatively planned for release.
 * Dependent Component Upgrade
   * K8s - RKE2 v1.37
   * Longhorn - v1.13
@@ -76,3 +71,8 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
   * KubeVirt - v1.9
   * Kube-OVN - v1.17
   * Base OS TBC (SLE Micro v6.2 or SLES 16.1)
+* [Guest Cluster API (CAPI) provider for Harvester](https://github.com/harvester/harvester/issues/8850)
+* [Support installation with IPv6 addresses](https://github.com/harvester/harvester/issues/9812)
+* [Reduce hardware requirements for installs using 3rd party software for VMs](https://github.com/harvester/harvester/issues/9098)
+* Multiple Load Balancer improvements
+* [Improve iSCSI & FC storage setup UX](https://github.com/harvester/harvester/issues/8284)
