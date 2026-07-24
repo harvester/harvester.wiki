@@ -36,6 +36,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 **ETA:** August 2026 (v1.9.0)
 > [!Important]
 > The items below are tentatively planned for release.
+> 
 * Dependent Component Upgrade
   * K8s - RKE2 v1.36
   * Longhorn - v1.12
@@ -47,6 +48,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 * [UX/UI for new VM migration tool](https://github.com/harvester/harvester/issues/10417)
 * [Harvester MCP server for Rancher Liz integration](https://github.com/harvester/harvester/issues/10373)
 * [Graduate bare-metal container workload support to GA](https://github.com/harvester/harvester/issues/5820)
+* [LVM CSI driver - GA](https://github.com/harvester/harvester/issues/10564) [planned for 1.9.1]
 * [Longhorn v2 data engine integration **Preview**](https://github.com/harvester/harvester/issues/9960) [planned for 1.9.1]
 * [Unified backup and restore interface framework](https://github.com/harvester/harvester/issues/9135)
 * [Standardize process for partners/customer to deploy and update extra kernel modules/packages/component images](https://github.com/harvester/harvester/issues/10418)
