@@ -1,5 +1,6 @@
 # Releases
 
+* [Harvester v1.7.2](#harvester-v172) - July 2026
 * [Harvester v1.8.1](#harvester-v181) - June 2026
 * [Harvester v1.8.0](#harvester-v180) - April 2026
 * [Harvester v1.7.1](#harvester-v171) - February 2026
@@ -28,6 +29,19 @@
 * [Harvester v1.0.0](#harvester-v100) - December 2021
 * [Harvester v0.3.0](#harvester-v100) - October 2021
 * [Harvester v0.2.0](#harvester-v100) - April 2021
+
+## Harvester v1.7.2
+* [Release Notes](https://github.com/harvester/harvester/releases/tag/v1.7.2)
+> [!Important]
+> 1.7.2 is a patch version and a security patch release. See the release notes for details of all issues patched.
+* Dependent Component Upgrade
+  * RKE2 - v1.34.9+rke2r1
+  * Longhorn - v1.10.2
+  * Rancher - v2.13.3
+  * KubeVirt - v1.6.6
+  * Kube-OVN - v1.14.10
+  * SLE Micro - v6.1
+  * CDI - 1.64.0
 
 ## Harvester v1.8.0
 * [Release Notes](https://github.com/harvester/harvester/releases/tag/v1.8.0)
