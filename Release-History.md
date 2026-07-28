@@ -43,6 +43,17 @@
   * SLE Micro - v6.1
   * CDI - 1.64.0
 
+## Harvester v1.8.1
+* [Release Notes](https://github.com/harvester/harvester/releases/tag/v1.8.1)
+* Dependent Component Upgrade
+  * K8s - RKE2 v1.35.6
+  * Longhorn - v1.11.2
+  * Rancher - v2.14.2
+  * KubeVirt - v1.7.0
+  * Kube-OVN - v1.15.4
+  * SLE Micro - v6.2
+  * CDI - 1.64.0
+
 ## Harvester v1.8.0
 * [Release Notes](https://github.com/harvester/harvester/releases/tag/v1.8.0)
 * Dependent Component Upgrade
