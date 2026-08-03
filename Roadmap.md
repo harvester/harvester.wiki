@@ -59,6 +59,8 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 * [Install to maintenance mode](https://github.com/harvester/harvester/issues/4424)
 * [Show mgmt NICs in the UI, MTU and Interfaces](https://github.com/harvester/harvester/issues/6110)
 * [Support vGPU's with container workloads](https://github.com/harvester/harvester/issues/5321)
+* [Support load balancers on non-management interfaces for guest clusters](https://github.com/harvester/harvester/issues/5486)
+* [Support provisioning of guest clusters on Harvester VMs attached to overlay networks](https://github.com/harvester/harvester/issues/9682)
 * [Compliant with CIS Linux security guidelines](https://github.com/harvester/harvester/issues/2392) [under review]
 * [Enhance Hardening guide including CIS and PSA](https://github.com/harvester/harvester/issues/9763) [under review]
   
