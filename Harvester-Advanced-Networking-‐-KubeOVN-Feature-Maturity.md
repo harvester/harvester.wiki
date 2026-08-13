@@ -35,14 +35,14 @@ External Access from Overlay VMs | ❌ | ❌ | ❌ | ✅
 Inbound Access to Overlay VMs | ❌ | ❌ | ❌ | ✅
 
 ## VM Integration
-Feature | v1.6 | v1.7 | v1.8 | v1.9
+Feature | v1.6 | v1.7 | v1.8 | v1.9 | ETA
 -- | -- | -- | -- | -- | --
 VM Creation on Overlay Networks | 🧪 | 🧪 | 🧪 | ✅
 VM Creation on Underlay Networks | ❌ | ❌ | ❌ | ✅
 Live Migration Support | ❌ | ❌ | ❌ | ✅
 
 ## Security and Network Isolation
-Feature | v1.6 | v1.7 | v1.8 | v1.9
+Feature | v1.6 | v1.7 | v1.8 | v1.9 | ETA
 -- | -- | -- | -- | -- | --
 Private Subnets | 🧪 | 🧪 | 🧪 | ✅
 Tenant Isolation | 🧪 | 🧪 | 🧪 | ✅
@@ -52,7 +52,7 @@ Underlay ACLs | ❌ | ❌ | ❌ | ✅
 Micro-segmentation | 🧪 | 🧪 | 🧪 | ✅
 
 ## Rancher Integration
-Feature | v1.6 | v1.7 | v1.8 | v1.9 
+Feature | v1.6 | v1.7 | v1.8 | v1.9 | ETA
 -- | -- | -- | -- | -- | --
 Guest clusters using Underlay Networks (default VPC) | ❌ | ❌ | ❌ | ✅
 Guest clusters using Overlay Networks (custom VPC) | ❌ | ❌ | ❌ | ✅
