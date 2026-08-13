@@ -24,7 +24,7 @@ Non-Mgmt Cluster Network as Underlay| ❌ | ❌ | ❌ | ✅
 IPv6 / Dual Stack | ❌  | ❌  | ❌  | ❌  | ⏳
 
 ## External Connectivity
-Feature | v1.6 | v1.7 | v1.8 | v1.9
+Feature | v1.6 | v1.7 | v1.8 | v1.9 | ETA
 -- | -- | -- | -- | -- | --
 Default VPC | 🧪 | 🧪 | 🧪 | ✅ 
 Custom VPC NAT GW | ❌ | ❌| ❌ | ✅
