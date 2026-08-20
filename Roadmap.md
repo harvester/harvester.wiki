@@ -65,7 +65,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 * [Enhance Hardening guide including CIS and PSA](https://github.com/harvester/harvester/issues/9763) [under review]
   
 ## Harvester v1.10
-**ETA:** December 2026 (v1.9.0)
+**ETA:** December 2026 (v1.10.0)
 > [!Important]
 > The scope has not been finalized yet. The items below are tentatively planned for release.
 * Dependent Component Upgrade
