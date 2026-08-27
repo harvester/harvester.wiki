@@ -46,7 +46,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
   * KubeVirt - v1.8
   * Kube-OVN - v1.16
   * SLE Micro - v6.2
-  * CDI - 1.64.0
+  * CDI - 1.64
 * [UX/UI for new VM migration tool](https://github.com/harvester/harvester/issues/10417)
 * [Longhorn v2 data engine integration **Preview**](https://github.com/harvester/harvester/issues/9960)
 * [Unified backup and restore interface framework](https://github.com/harvester/harvester/issues/9135)
@@ -73,7 +73,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
   * KubeVirt - v1.8
   * Kube-OVN - v1.16
   * SLE Micro - v6.2
-  * CDI - 1.64.0
+  * CDI - 1.64
 * [Harvester MCP server for Rancher Liz integration](https://github.com/harvester/harvester/issues/10373)
 * [Graduate bare-metal container workload support to GA](https://github.com/harvester/harvester/issues/5820)
 * [LVM CSI driver - GA](https://github.com/harvester/harvester/issues/10564)
