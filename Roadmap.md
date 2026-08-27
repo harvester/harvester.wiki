@@ -46,10 +46,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
   * SLE Micro - v6.2
   * CDI - 1.64.0
 * [UX/UI for new VM migration tool](https://github.com/harvester/harvester/issues/10417)
-* [Harvester MCP server for Rancher Liz integration](https://github.com/harvester/harvester/issues/10373)
-* [Graduate bare-metal container workload support to GA](https://github.com/harvester/harvester/issues/5820)
-* [LVM CSI driver - GA](https://github.com/harvester/harvester/issues/10564) [planned for 1.9.1]
-* [Longhorn v2 data engine integration **Preview**](https://github.com/harvester/harvester/issues/9960) [planned for 1.9.1]
+* [Longhorn v2 data engine integration **Preview**](https://github.com/harvester/harvester/issues/9960)
 * [Unified backup and restore interface framework](https://github.com/harvester/harvester/issues/9135)
 * [Standardize process for partners/customer to deploy and update extra kernel modules/packages/component images](https://github.com/harvester/harvester/issues/10418)
 * [Prevent started VM after cloning or snapshotting](https://github.com/harvester/harvester/issues/10422)
@@ -61,8 +58,13 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 * [Support vGPU's with container workloads](https://github.com/harvester/harvester/issues/5321)
 * [Support load balancers on non-management interfaces for guest clusters](https://github.com/harvester/harvester/issues/5486)
 * [Support provisioning of guest clusters on Harvester VMs attached to overlay networks](https://github.com/harvester/harvester/issues/9682)
-* [Compliant with CIS Linux security guidelines](https://github.com/harvester/harvester/issues/2392) [under review]
-* [Enhance Hardening guide including CIS and PSA](https://github.com/harvester/harvester/issues/9763) [under review]
+
+### v1.9.1
+
+* [Harvester MCP server for Rancher Liz integration](https://github.com/harvester/harvester/issues/10373) [planned for 1.9.1]
+* [Graduate bare-metal container workload support to GA](https://github.com/harvester/harvester/issues/5820) [planned for 1.9.1]
+* [LVM CSI driver - GA](https://github.com/harvester/harvester/issues/10564) [planned for 1.9.1]
+* [Virtual Machine Auto Balance (descheduler) GA](https://github.com/harvester/harvester/issues/10779)[planned for 1.9.1]
   
 ## Harvester v1.10
 **ETA:** December 2026 (v1.10.0)
