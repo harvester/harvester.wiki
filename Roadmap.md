@@ -33,6 +33,8 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 # Planned Release
 
 ## Harvester v1.9
+
+### v1.9.1
 **ETA:** August 2026 (v1.9.0)
 > [!Important]
 > The items below are tentatively planned for release.
@@ -60,13 +62,26 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 * [Support provisioning of guest clusters on Harvester VMs attached to overlay networks](https://github.com/harvester/harvester/issues/9682)
 
 ### v1.9.1
-
-* [Harvester MCP server for Rancher Liz integration](https://github.com/harvester/harvester/issues/10373) [planned for 1.9.1]
-* [Graduate bare-metal container workload support to GA](https://github.com/harvester/harvester/issues/5820) [planned for 1.9.1]
-* [LVM CSI driver - GA](https://github.com/harvester/harvester/issues/10564) [planned for 1.9.1]
-* [Virtual Machine Auto Balance (descheduler) GA](https://github.com/harvester/harvester/issues/10779)[planned for 1.9.1]
+**ETA:** Octobor 2026
+> [!Important]
+> The items below are tentatively planned for release.
+> 
+* Dependent Component Upgrade
+  * K8s - RKE2 v1.36
+  * Longhorn - v1.12
+  * Rancher - v2.15
+  * KubeVirt - v1.8
+  * Kube-OVN - v1.16
+  * SLE Micro - v6.2
+  * CDI - 1.64.0
+* [Harvester MCP server for Rancher Liz integration](https://github.com/harvester/harvester/issues/10373)
+* [Graduate bare-metal container workload support to GA](https://github.com/harvester/harvester/issues/5820)
+* [LVM CSI driver - GA](https://github.com/harvester/harvester/issues/10564)
+* [Virtual Machine Auto Balance (descheduler) GA](https://github.com/harvester/harvester/issues/10779)
   
 ## Harvester v1.10
+
+### v1.10.0
 **ETA:** December 2026 (v1.10.0)
 > [!Important]
 > The scope has not been finalized yet. The items below are tentatively planned for release.
