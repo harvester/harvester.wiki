@@ -14,8 +14,8 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 
 ## Harvester v1.9
 
-### v1.9.1
-**ETA:** August 2026 (v1.9.0)
+### v1.9.0
+**ETA:** September 2026 (v1.9.0)
 > [!Important]
 > The items below are tentatively planned for release.
 > 
