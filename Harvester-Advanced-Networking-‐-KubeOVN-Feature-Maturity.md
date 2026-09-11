@@ -54,8 +54,8 @@ Micro-segmentation | 🧪 | 🧪 | 🧪 | ✅
 ## Rancher Integration
 Feature | v1.6 | v1.7 | v1.8 | v1.9 | ETA
 -- | -- | -- | -- | -- | --
-Guest clusters using Underlay Networks (default VPC) | ❌ | ❌ | ❌ | ✅
-Guest clusters using Overlay Networks (custom VPC) | ❌ | ❌ | ❌ | ✅
+Guest clusters using Underlay Networks (default VPC) | ❌ | ❌ | ❌ | 🧪
+Guest clusters using Overlay Networks (custom VPC) | ❌ | ❌ | ❌ | 🧪 
 
 ## Advanced Features
 Feature | v1.6 | v1.7 | v1.8 | v1.9 | ETA
