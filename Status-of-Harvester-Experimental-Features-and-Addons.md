@@ -33,7 +33,7 @@ We do not recommend that experimental features are used in production environmen
 | | K3s node driver | 1.4 or before | Tech Preview | 
 | Storage | [LVM CSI (Local Storage)](https://docs.harvesterhci.io/v1.8/advanced/addons/lvm-local-storage) | 1.4 or before | Experimental | [1.9.1](https://github.com/harvester/harvester/issues/10564) |
 | | auto-disk-provision-paths | | Experimental | 
-| | [Longhorn v2 Data Engine](https://docs.harvesterhci.io/v1.8/advanced/longhorn-v2) | | Experimental | [1.10](https://github.com/harvester/harvester/issues/11270) |
+| | [Longhorn v2 Data Engine](https://docs.harvesterhci.io/v1.8/advanced/longhorn-v2) | | Experimental | [1.9 as Preview](https://github.com/harvester/harvester/issues/9960), [1.10 as GA](https://github.com/harvester/harvester/issues/11270) |
 | Networking | [Managed DHCP](https://docs.harvesterhci.io/v1.8/advanced/addons/managed-dhcp) | 1.4 or before | Experimental | [Preview](https://github.com/harvester/harvester/issues/6746) and [GA](https://github.com/harvester/harvester/issues/5822)
 | | [Advanced Networking (Kube-OVN)](https://docs.harvesterhci.io/v1.8/advanced/addons/kubeovn-operator) | 1.6 | Experimental | See section below |
 
