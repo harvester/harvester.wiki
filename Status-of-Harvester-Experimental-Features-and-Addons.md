@@ -24,7 +24,7 @@ We do not recommend that experimental features are used in production environmen
 | :--- | :--- | :---: | :---: | :---: |
 | Host | [Upgrade Manager (v2)](https://docs.harvesterhci.io/v1.8/advanced/addons/upgrade-manager) | 1.8.0 | Experimental | 1.10, default in 1.11 |
 | | [Virtual Machine Auto Balance](https://docs.harvesterhci.io/v1.8/advanced/addons/virtual-machine-auto-balance/) | 1.7.0 | Experimental | [1.9.1](https://github.com/harvester/harvester/issues/10779)|
-| | [Seeder](https://docs.harvesterhci.io/v1.8/advanced/addons/seeder) | 1.4 or before | Experimental | 
+| | [Seeder](https://docs.harvesterhci.io/v1.8/advanced/addons/seeder) | 1.4 or before | Experimental | [1.9.1](https://github.com/harvester/harvester/issues/10649)|
 | | Baremetal container workloads | | Experimental | [1.9.0](https://github.com/harvester/harvester/issues/5820) |
 | Rancher Integration | [Rancher as a vCluster](https://docs.harvesterhci.io/v1.4/advanced/addons/rancher-vcluster/) | 1.4 or before | Experimental | 
 | | [Fleet Support](https://docs.harvesterhci.io/v1.8/rancher/rancher-integration/#fleet-support-experimental) | 1.3.0 | Experimental |
