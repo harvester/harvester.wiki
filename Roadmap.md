@@ -14,33 +14,6 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 
 ## Harvester v1.9
 
-### v1.9.0
-**ETA:** September 2026 (v1.9.0)
-> [!Important]
-> The items below are tentatively planned for release.
-> 
-* Dependent Component Upgrade
-  * K8s - RKE2 v1.36
-  * Longhorn - v1.12
-  * Rancher - v2.15
-  * KubeVirt - v1.8
-  * Kube-OVN - v1.16
-  * SLE Micro - v6.2
-  * CDI - 1.64
-* [UX/UI for new VM migration tool](https://github.com/harvester/harvester/issues/10417)
-* [Longhorn v2 data engine integration **Preview**](https://github.com/harvester/harvester/issues/9960)
-* [Unified backup and restore interface framework](https://github.com/harvester/harvester/issues/9135)
-* [Standardize process for partners/customer to deploy and update extra kernel modules/packages/component images](https://github.com/harvester/harvester/issues/10418)
-* [Prevent started VM after cloning or snapshotting](https://github.com/harvester/harvester/issues/10422)
-* [Provide identity to running VMs via Kubernetes Service accounts](https://github.com/harvester/harvester/issues/10426)
-* [Unattend.xml support for Windows](https://github.com/harvester/harvester/issues/1836)
-* [Allow changing the VM's name](https://github.com/harvester/harvester/issues/10423)
-* [Install to maintenance mode](https://github.com/harvester/harvester/issues/4424)
-* [Show mgmt NICs in the UI, MTU and Interfaces](https://github.com/harvester/harvester/issues/6110)
-* [Support vGPU's with container workloads](https://github.com/harvester/harvester/issues/5321)
-* [Support load balancers on non-management interfaces for guest clusters](https://github.com/harvester/harvester/issues/5486)
-* [Support provisioning of guest clusters on Harvester VMs attached to overlay networks](https://github.com/harvester/harvester/issues/9682)
-
 ### v1.9.1
 **ETA:** October 2026
 > [!Important]
