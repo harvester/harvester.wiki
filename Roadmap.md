@@ -42,7 +42,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 * [Support provisioning of guest clusters on Harvester VMs attached to overlay networks](https://github.com/harvester/harvester/issues/9682)
 
 ### v1.9.1
-**ETA:** Octobor 2026
+**ETA:** October 2026
 > [!Important]
 > The items below are tentatively planned for release.
 > 
@@ -64,7 +64,8 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 ### v1.10.0
 **ETA:** December 2026 (v1.10.0)
 > [!Important]
-> The scope has not been finalized yet. The items below are tentatively planned for release.
+> The items below are tentatively planned for release.
+
 * Dependent Component Upgrade
   * K8s - RKE2 v1.37
   * Longhorn - v1.13
@@ -73,7 +74,8 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
   * Kube-OVN - v1.17
   * Base OS TBC (SLE Micro v6.2 or SLES 16.1)
 * [Guest Cluster API (CAPI) provider for Harvester](https://github.com/harvester/harvester/issues/8850)
-* [Support installation with IPv6 addresses](https://github.com/harvester/harvester/issues/9812)
-* [Reduce hardware requirements for installs using 3rd party software for VMs](https://github.com/harvester/harvester/issues/9098)
-* Multiple Load Balancer improvements
-* [Improve iSCSI & FC storage setup UX](https://github.com/harvester/harvester/issues/8284)
+* [Profiling for Upgrades to find areas to optimize](https://github.com/harvester/harvester/issues/10421)
+* [Reduce resources required by Longhorn as an install option](https://github.com/harvester/harvester/issues/9098)
+* [Resource Health Dashboard](https://github.com/harvester/harvester/issues/8436)
+* [Initial Engine for VM Backup/Restore with Third-Party Storage](https://github.com/harvester/harvester/issues/10567)
+* [Create the formal procedure for hotfix patch](https://github.com/harvester/harvester/issues/11362)
