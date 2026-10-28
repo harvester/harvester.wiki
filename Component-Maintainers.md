@@ -5,7 +5,7 @@ Owners are taken from each repository's `CODEOWNERS` file where one exists (snap
 | Repository | Owner |
 | --- | --- |
 | https://github.com/harvester/harvester | [@harvester/maintainer](https://github.com/orgs/harvester/teams/maintainer) — per-package owners in [CODEOWNERS](https://github.com/harvester/harvester/blob/master/CODEOWNERS) |
-| https://github.com/harvester/harvester-ui-extension | [@a110605](https://github.com/a110605) [@houhoucoop](https://github.com/houhoucoop) |
+| https://github.com/harvester/harvester-ui-extension | [@houhoucoop](https://github.com/houhoucoop) |
 | https://github.com/harvester/os2 | [@Vicente-Cheng](https://github.com/Vicente-Cheng) [@tserong](https://github.com/tserong) [@ibrokethecloud](https://github.com/ibrokethecloud) |
 | https://github.com/harvester/rancherd | [@bk201](https://github.com/bk201) [@wheatdog](https://github.com/wheatdog) |
 | https://github.com/harvester/harvester-csi-driver | [@Vicente-Cheng](https://github.com/Vicente-Cheng) [@WebberHuang1118](https://github.com/WebberHuang1118) |
