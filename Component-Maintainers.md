@@ -23,7 +23,7 @@ Owners are taken from each repository's `CODEOWNERS` file where one exists (snap
 | https://github.com/harvester/cloud-provider-harvester | [@w13915984028](https://github.com/w13915984028) [@starbops](https://github.com/starbops) |
 | https://github.com/harvester/docker-machine-driver-harvester | [@wheatdog](https://github.com/wheatdog) [@votdev](https://github.com/votdev) |
 | https://github.com/harvester/terraform-provider-harvester | [@m-ildefons](https://github.com/m-ildefons) [@brandboat](https://github.com/brandboat) |
-| https://github.com/harvester/cluster-api-provider-harvester | [@belgaied2](https://github.com/belgaied2) *(no @harvester/dev fallback)* |
+| https://github.com/harvester/cluster-api-provider-harvester | [@ibrokethecloud](https://github.com/ibrokethecloud) |
 | https://github.com/harvester/harvester-mcp-server | [@bk201](https://github.com/bk201) [@Yu-Jack](https://github.com/Yu-Jack) |
 | https://github.com/harvester/eventrouter | [@w13915984028](https://github.com/w13915984028) |
 | https://github.com/harvester/resource-health-controller | [@Yu-Jack](https://github.com/Yu-Jack) |
