@@ -4,7 +4,9 @@ Harvester's base operating system is derived from [SUSE Linux Micro](https://www
 
 | Harvester Version | Container Image |
 | ----------------- | --------------- |
-| v1.8.x            | [registry.suse.com/suse/sl-micro/6.2/baremetal-os-container:latest](https://registry.suse.com/repositories/suse-sl-micro-6-2-baremetal-os-container) 
+| v1.10.x            | [registry.suse.com/suse/sl-micro/6.2/baremetal-os-container:latest](https://registry.suse.com/repositories/suse-sl-micro-6-2-baremetal-os-container) |
+| v1.9.x            | [registry.suse.com/suse/sl-micro/6.2/baremetal-os-container:latest](https://registry.suse.com/repositories/suse-sl-micro-6-2-baremetal-os-container) |
+| v1.8.x            | [registry.suse.com/suse/sl-micro/6.2/baremetal-os-container:latest](https://registry.suse.com/repositories/suse-sl-micro-6-2-baremetal-os-container) |
 | v1.7.x            | [registry.suse.com/suse/sl-micro/6.1/baremetal-os-container:latest](https://registry.suse.com/repositories/suse-sl-micro-6-1-baremetal-os-container) |
 | v1.6.x            | [registry.suse.com/suse/sle-micro/5.5:latest](https://registry.suse.com/repositories/suse-sle-micro-5-5) |
 | v1.5.x            | [registry.suse.com/suse/sle-micro/5.5:latest](https://registry.suse.com/repositories/suse-sle-micro-5-5) |
@@ -17,7 +19,17 @@ Container images for the base OS (and headers, needed for nvidia-driver-toolkit)
 | ------------------- | --------------- |
 | [isv:Rancher:Harvester:OS:Dev/baseos](https://build.opensuse.org/package/show/isv:Rancher:Harvester:OS:Dev/baseos) | registry.opensuse.org/isv/rancher/harvester/os/dev/main/baseos:latest |
 | [isv:Rancher:Harvester:OS:Dev/baseos-headers](https://build.opensuse.org/package/show/isv:Rancher:Harvester:OS:Dev/baseos-headers) | registry.opensuse.org/isv/rancher/harvester/os/dev/main/baseos-headers:latest |
-| [isv:Rancher:Harvester:OS:v1.5/baseos](https://build.opensuse.org/package/show/isv:Rancher:Harvester:OS:v1.5/baseos) | registry.opensuse.org/isv/rancher/harvester/os/v1.5/main/baseos:latest |
+| [isv:Rancher:Harvester:OS:v1.10/baseos](https://build.opensuse.org/package/show/isv:Rancher:Harvester:OS:v1.10/baseos) | registry.opensuse.org/isv/rancher/harvester/os/v1.10/main/baseos:latest |
+| [isv:Rancher:Harvester:OS:v1.10/baseos-headers](https://build.opensuse.org/package/show/isv:Rancher:Harvester:OS:v1.10/baseos-headers) | registry.opensuse.org/isv/rancher/harvester/os/v1.10/main/baseos-headers:latest |
+| [isv:Rancher:Harvester:OS:v1.9/baseos](https://build.opensuse.org/package/show/isv:Rancher:Harvester:OS:v1.9/baseos) | registry.opensuse.org/isv/rancher/harvester/os/v1.9/main/baseos:latest |
+| [isv:Rancher:Harvester:OS:v1.9/baseos-headers](https://build.opensuse.org/package/show/isv:Rancher:Harvester:OS:v1.9/baseos-headers) | registry.opensuse.org/isv/rancher/harvester/os/v1.9/main/baseos-headers:latest |
+| [isv:Rancher:Harvester:OS:v1.8/baseos](https://build.opensuse.org/package/show/isv:Rancher:Harvester:OS:v1.8/baseos) | registry.opensuse.org/isv/rancher/harvester/os/v1.8/main/baseos:latest |
+| [isv:Rancher:Harvester:OS:v1.8/baseos-headers](https://build.opensuse.org/package/show/isv:Rancher:Harvester:OS:v1.8/baseos-headers) | registry.opensuse.org/isv/rancher/harvester/os/v1.8/main/baseos-headers:latest |
+| [isv:Rancher:Harvester:OS:v1.7/baseos](https://build.opensuse.org/package/show/isv:Rancher:Harvester:OS:v1.7/baseos) | registry.opensuse.org/isv/rancher/harvester/os/v1.7/main/baseos:latest |
+| [isv:Rancher:Harvester:OS:v1.7/baseos-headers](https://build.opensuse.org/package/show/isv:Rancher:Harvester:OS:v1.7/baseos-headers) | registry.opensuse.org/isv/rancher/harvester/os/v1.7/main/baseos-headers:latest |
+| [isv:Rancher:Harvester:OS:v1.6/baseos](https://build.opensuse.org/package/show/isv:Rancher:Harvester:OS:v1.6/baseos) | registry.opensuse.org/isv/rancher/harvester/os/v1.6/main/baseos:latest |
+| [isv:Rancher:Harvester:OS:v1.6/baseos-headers](https://build.opensuse.org/package/show/isv:Rancher:Harvester:OS:v1.6/baseos-headers) | registry.opensuse.org/isv/rancher/harvester/os/v1.6/main/baseos-headers:latest |
+| [isv:Rancher:Harvester:OS:v1.6/baseos](https://build.opensuse.org/package/show/isv:Rancher:Harvester:OS:v1.5/baseos) | registry.opensuse.org/isv/rancher/harvester/os/v1.5/main/baseos:latest |
 | [isv:Rancher:Harvester:OS:v1.5/baseos-headers](https://build.opensuse.org/package/show/isv:Rancher:Harvester:OS:v1.5/baseos-headers) | registry.opensuse.org/isv/rancher/harvester/os/v1.5/main/baseos-headers:latest |
 | [isv:Rancher:Harvester:OS:v1.4/baseos](https://build.opensuse.org/package/show/isv:Rancher:Harvester:OS:v1.4/baseos) | registry.opensuse.org/isv/rancher/harvester/os/v1.4/main/baseos:latest |
 | [isv:Rancher:Harvester:OS:v1.4/baseos-headers](https://build.opensuse.org/package/show/isv:Rancher:Harvester:OS:v1.4/baseos-headers) | registry.opensuse.org/isv/rancher/harvester/os/v1.4/main/baseos-headers:latest |
@@ -36,12 +48,17 @@ Finally, [harvester-installer](https://github.com/harvester/harvester-installer)
 
 Branches of harvester-installer and os2 map to harvester-os container images as follows:
 
-| harvester-installer | os2       | rancher/harvester-os | Image Published |
-| ------------------- | --------- | -------------------- | --------- |
-| master              | sle-micro | rancher/harvester-os:sle-micro-head | daily (automatic)
-| v1.5                | harvester-v1.5.x | rancher/harvester-os:v1.5-YYYYMMDD | when tagged |
-| v1.4                | harvester-v1.4.x | rancher/harvester-os:v1.4-YYYYMMDD | when tagged |
-| v1.3                | harvester-v1.3.x | rancher/harvester-os:v1.3-YYYYMMDD | when tagged |
+| harvester-installer | os2               | rancher/harvester-os                | Image Published   |
+| ------------------- | ----------------- | ----------------------------------- | ----------------- |
+| master              | sle-micro         | rancher/harvester-os:sle-micro-head | daily (automatic) |
+| v1.10               | harvester-v1.10.x | rancher/harvester-os:v1.10-YYYYMMDD | when tagged       |
+| v1.9                | harvester-v1.9.x  | rancher/harvester-os:v1.9-YYYYMMDD  | when tagged       |
+| v1.8                | harvester-v1.8.x  | rancher/harvester-os:v1.8-YYYYMMDD  | when tagged       |
+| v1.7                | harvester-v1.7.x  | rancher/harvester-os:v1.7-YYYYMMDD  | when tagged       |
+| v1.6                | harvester-v1.6.x  | rancher/harvester-os:v1.6-YYYYMMDD  | when tagged       |
+| v1.5                | harvester-v1.5.x  | rancher/harvester-os:v1.5-YYYYMMDD  | when tagged       |
+| v1.4                | harvester-v1.4.x  | rancher/harvester-os:v1.4-YYYYMMDD  | when tagged       |
+| v1.3                | harvester-v1.3.x  | rancher/harvester-os:v1.3-YYYYMMDD  | when tagged       |
 
 Specific Harvester releases map to specific tags, for example:
 
