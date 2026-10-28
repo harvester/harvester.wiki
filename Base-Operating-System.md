@@ -40,6 +40,18 @@ If we need to add additional packages to the baseos for whatever reason, we do s
 
 Where there are additional packages necessary to include in the baseos that _aren't_ available in the underying SL Micro repositories (or that are present but outdated), we have packaged those in subprojects of [isv:Rancher:Harvester:ExtraPackages](https://build.opensuse.org/project/subprojects/isv:Rancher:Harvester:ExtraPackages).
 
+| Repo | Number of Extra Packages |
+| ---- | ------------------------ |
+| https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:Dev   | 16 |
+| https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:v1.10 | 16 |
+| https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:v1.9  | 8  |
+| https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:v1.8  | 8  |
+| https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:v1.7  | 8  |
+| https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:v1.6  | 3  |
+| https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:v1.5  | 3  |
+| https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:v1.4  | 3  |
+| https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:v1.3  | 7  |
+
 The baseos container images from OBS are always the latest and greatest for a given version stream.
 
 On top of baseos, we have [os2](https://github.com/harvester/os2), which takes the above container images, adds additional files necessary for [Elemental](https://github.com/rancher/elemental-toolkit/) configuration, and extra software that isn't packaged as an RPM, such as `rancherd`.  Releases in the os2 repo are tagged periodically by the release captain for each Harvester release (see [[Create a Harvester release]]).  There are Github actions in place to publish os2 images to [rancher/harvester-os](https://hub.docker.com/r/rancher/harvester-os) and [rancher/nvidia-driver-toolkit](https://hub.docker.com/r/rancher/harvester-nvidia-driver-toolkit/) on Docker Hub.
