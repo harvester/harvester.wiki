@@ -9,7 +9,7 @@ Owners are taken from each repository's `CODEOWNERS` file where one exists (snap
 | https://github.com/harvester/os2 | [@Vicente-Cheng](https://github.com/Vicente-Cheng) [@tserong](https://github.com/tserong) [@ibrokethecloud](https://github.com/ibrokethecloud) |
 | https://github.com/harvester/rancherd | [@bk201](https://github.com/bk201) [@wheatdog](https://github.com/wheatdog) |
 | https://github.com/harvester/harvester-csi-driver | [@Vicente-Cheng](https://github.com/Vicente-Cheng) [@WebberHuang1118](https://github.com/WebberHuang1118) |
-| https://github.com/harvester/node-disk-manager | [@harvester/storage](https://github.com/orgs/harvester/teams/storage) [@harvester/maintainer](https://github.com/orgs/harvester/teams/maintainer) [@Vicente-Cheng](https://github.com/Vicente-Cheng) [@tserong](https://github.com/tserong) [@Yu-Jack](https://github.com/Yu-Jack) |
+| https://github.com/harvester/node-disk-manager | [@tserong](https://github.com/tserong) [@Vicente-Cheng](https://github.com/Vicente-Cheng) [@Yu-Jack](https://github.com/Yu-Jack) |
 | https://github.com/harvester/node-manager | [@harvester/maintainer](https://github.com/orgs/harvester/teams/maintainer) [@brandboat](https://github.com/brandboat) [@tserong](https://github.com/tserong) |
 | https://github.com/harvester/networkfs-manager | [@harvester/maintainer](https://github.com/orgs/harvester/teams/maintainer) [@Vicente-Cheng](https://github.com/Vicente-Cheng) |
 | https://github.com/harvester/network-controller-harvester | [@w13915984028](https://github.com/w13915984028) [@rrajendran17](https://github.com/rrajendran17) [@starbops](https://github.com/starbops) |
