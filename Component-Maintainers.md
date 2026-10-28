@@ -10,8 +10,8 @@ Owners are taken from each repository's `CODEOWNERS` file where one exists (snap
 | https://github.com/harvester/rancherd | [@bk201](https://github.com/bk201) [@wheatdog](https://github.com/wheatdog) |
 | https://github.com/harvester/harvester-csi-driver | [@Vicente-Cheng](https://github.com/Vicente-Cheng) [@WebberHuang1118](https://github.com/WebberHuang1118) |
 | https://github.com/harvester/node-disk-manager | [@tserong](https://github.com/tserong) [@Vicente-Cheng](https://github.com/Vicente-Cheng) [@Yu-Jack](https://github.com/Yu-Jack) |
-| https://github.com/harvester/node-manager | [@harvester/maintainer](https://github.com/orgs/harvester/teams/maintainer) [@brandboat](https://github.com/brandboat) [@tserong](https://github.com/tserong) |
-| https://github.com/harvester/networkfs-manager | [@harvester/maintainer](https://github.com/orgs/harvester/teams/maintainer) [@Vicente-Cheng](https://github.com/Vicente-Cheng) |
+| https://github.com/harvester/node-manager | [@brandboat](https://github.com/brandboat) [@tserong](https://github.com/tserong) |
+| https://github.com/harvester/networkfs-manager | [@WebberHuang1118](https://github.com/WebberHuang1118) [@Vicente-Cheng](https://github.com/Vicente-Cheng) |
 | https://github.com/harvester/network-controller-harvester | [@w13915984028](https://github.com/w13915984028) [@rrajendran17](https://github.com/rrajendran17) [@starbops](https://github.com/starbops) |
 | https://github.com/harvester/load-balancer-harvester | [@w13915984028](https://github.com/w13915984028) [@starbops](https://github.com/starbops) [@martindekov](https://github.com/martindekov) |
 | https://github.com/harvester/vm-dhcp-controller | [@starbops](https://github.com/starbops) |
