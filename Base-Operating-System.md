@@ -38,7 +38,7 @@ Container images for the base OS (and headers, needed for nvidia-driver-toolkit)
 
 If we need to add additional packages to the baseos for whatever reason, we do so by updating the `zypper in [...]` line in the appropriate Dockerfile(s) on OBS, because the build environment there has access to all the underying SL Micro packages.
 
-Where there are additional packages necessary to include in the baseos that _aren't_ available in the underying SL Micro repositories (or that are present but outdated), we have packaged those in subprojects of [isv:Rancher:Harvester:ExtraPackages](https://build.opensuse.org/project/subprojects/isv:Rancher:Harvester:ExtraPackages).
+Where there are additional packages necessary to include in the baseos that _aren't_ available in the underying SL Micro repositories (or that are present but outdated), we have packaged those in subprojects of [isv:Rancher:Harvester:ExtraPackages](https://build.opensuse.org/project/subprojects/isv:Rancher:Harvester:ExtraPackages). Note that https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:Dev may include packages that are experimental or for purposes outside baseos, whereas the versioned subprojects will only include packages actually needed for the given release.
 
 | Repo | Number of Extra Packages |
 | ---- | ------------------------ |
