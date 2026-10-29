@@ -38,8 +38,34 @@ Create the `v1.8` branch for:
 
 ### Special Case: OS2 / OBS
 * **[harvester/os2](https://github.com/harvester/os2)** and **OBS** (Open Build Service) branching require manual coordination.
-* **Action**: Contact _Tim Serong_ to handle the branch creation for these components.
-
+* OBS:
+  * Create versioned subprojects under https://build.opensuse.org/project/subprojects/isv:Rancher:Harvester:ExtraPackages and https://build.opensuse.org/project/subprojects/isv:Rancher:Harvester:OS, for example:
+    * https://build.opensuse.org/project/show/isv:Rancher:Harvester:OS:v1.10
+    * https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:v1.10
+  * Ensure Project Config and Meta is set correctly for both the above. In general:
+    * For ExtraPackages:vX.Y, Project Config should be empty, and project Meta should only list one repo, e.g. sl-micro-6.2 (whereas ExtraPackages:Dev may have several repos for various reasons unrelated to specific releases).
+    * For OS:vX.Y, Project Config should be copied from OS:Dev (it will include `BuildEngine: podman` and some `Prefer` and `Substitue` lines), and Project Meta should only list one repo (main), with a `<path project/>` line that refers to the versioned ExtraPackages repo.
+    * If in doubt, compare Project Config and Meta for Dev and existing versioned subprojects.
+    * If still in doubt, contact _Tim Serong_ who is always happy to answer questions about this stuff.
+  * Link all necessary packages from the Dev repos to the new versioned repo, e.g.:
+    ```
+    > for p in elemental-toolkit fio iotop k9s tcpdump yip yq ; do osc linkpac isv:Rancher:Harvester:ExtraPackages:Dev $p isv:Rancher:Harvester:ExtraPackages:v1.10 ; done
+    > for p in baseos baseos-headers ; do osc linkpac isv:Rancher:Harvester:OS:Dev $p isv:Rancher:Harvester:OS:v1.10 ; done
+    ```
+    This means that if there are changes required (bugs to be fixed, etc.) we can just tweak e.g. Dev/baseos, and it will be picked up automatically by the latest versioned release, without having to go through an extra submit request on OBS.
+  * Update baseos and baseos-headers to include a version tag, e.g.:
+    * https://build.opensuse.org/package/rdiff/isv:Rancher:Harvester:OS:v1.10/baseos?linkrev=base&rev=2
+    * https://build.opensuse.org/package/rdiff/isv:Rancher:Harvester:OS:v1.10/baseos-headers?linkrev=base&rev=2
+  * LATER IN THE RELEASE (think: towards the last RC), REMEMBER TO UNLINK ALL THE VERSIONED PACKAGES, e.g.:
+    ```
+    > for p in elemental-toolkit fio iotop k9s tcpdump yip yq ; do osc detachbranch isv:Rancher:Harvester:ExtraPackages:v1.10 $p ; done
+    > for p in baseos baseos-headers ; do osc detachbranch isv:Rancher:Harvester:OS:v1.10 $p ; done
+    ```
+    This will ensure that if anyone's making changes to Dev packages for the _next_ release, they don't mess up the current one.
+* [harvester/os2](https://github.com/harvester/os2)
+  * Create a new release branch in [harvester/os2](https://github.com/harvester/os2) (e.g. `harvester-v1.10.x`) and open a PR against that branch to update the container images from dev to the release versions, e.g.: https://github.com/harvester/os2/pull/288
+  * Open a PR to update the package diffs, e.g. https://github.com/harvester/os2/pull/289
+    * You may also take the opportunity to drop diffs for old/EOL releases
 ---
 
 ## 2. Update Harvester Repo (v1.8 Branch)
