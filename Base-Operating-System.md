@@ -42,8 +42,8 @@ Where there are additional packages necessary to include in the baseos that _are
 
 | Repo | Number of Extra Packages |
 | ---- | ------------------------ |
-| https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:Dev   | 16 |
-| https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:v1.10 | 16 |
+| https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:Dev   | 15 |
+| https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:v1.10 | 7  |
 | https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:v1.9  | 8  |
 | https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:v1.8  | 8  |
 | https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:v1.7  | 8  |
