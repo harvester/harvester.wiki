@@ -117,5 +117,6 @@ After the release branch is stable, the **master/main** branch must be bumped to
 * **harvester/charts**: Bump the chart versions to `v1.9.0-dev.0`. (Reference PR: https://github.com/harvester/charts/pull/435)
 
 ### 4.2 Addons & Deployments
-* **harvester/addons**: Update `version_info` to `v1.9.0-dev.0`. (Reference PR: https://github.com/harvester/addons/pull/182)
+* v1.8 and older releases only: **harvester/addons**: Update `version_info` to `v1.9.0-dev.0`. (Reference PR: https://github.com/harvester/addons/pull/182)
+* v1.9 and newer releases: **[addons/version_info](https://github.com/harvester/harvester/blob/master/addons/version_info)**: Update chart references. (Reference PR: https://github.com/harvester/harvester/pull/12116)
 * **[deploy/charts/harvester](https://github.com/harvester/harvester/tree/master/deploy/charts/harvester)**: Update all chart references used by Harvester to `v1.9.0-dev.0`. (Reference PR: https://github.com/harvester/harvester/pull/9488)
