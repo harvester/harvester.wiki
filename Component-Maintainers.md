@@ -55,8 +55,8 @@ Owners are taken from each repository's `CODEOWNERS` file where one exists (snap
 
 | Repository | Owner |
 | --- | --- |
-| https://github.com/harvester/docs | [@jillian-maroket](https://github.com/jillian-maroket) |
-| https://github.com/harvester/harvesterhci.io | [@jillian-maroket](https://github.com/jillian-maroket) |
-| https://github.com/harvester/release-notes | [@jillian-maroket](https://github.com/jillian-maroket) |
+| https://github.com/harvester/docs | [@sushant-suse](https://github.com/jillian-maroket) |
+| https://github.com/harvester/harvesterhci.io | [@sushant-suse](https://github.com/jillian-maroket) |
+| https://github.com/harvester/release-notes | [@sushant-suse](https://github.com/jillian-maroket) |
 
 Archived repositories (dashboard, dhcp, harvester-ui, kube-vip, ...) are intentionally not listed.
