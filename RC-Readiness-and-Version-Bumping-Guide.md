@@ -74,15 +74,38 @@ Once the `v1.8` branch is created, the following files must be updated to point 
 
 ### 2.1 UI & Settings (`pkg/settings/settings.go`)
 Update the default URLs to the release-specific paths:
-* **DefaultDashboardUIURL**: `https://releases.rancher.com/harvester-ui/dashboard/release-harvester-v1.8/index.htm`
-* **DefaultUIPluginURL**: `https://releases.rancher.com/harvester-ui/plugin/harvester-release-harvester-v1.7/harvester-latest.umd.min.js`
+* **DefaultDashboardUIURL**:
+
+```diff
+- DefaultDashboardUIURL = "https://releases.rancher.com/harvester-ui/dashboard/latest/index.html"
++ DefaultDashboardUIURL = "https://releases.rancher.com/harvester-ui/dashboard/release-harvester-v1.8/index.html"
+```
+
+* **DefaultUIPluginURL**:
+
+```diff
+- DefaultUIPluginURL = "https://releases.rancher.com/harvester-ui/plugin/harvester-latest/harvester-latest.umd.min.js"
++ DefaultUIPluginURL = "https://releases.rancher.com/harvester-ui/plugin/harvester-release-harvester-v1.8/harvester-release-harvester-v1.8.umd.min.js"
+```
 
 ### 2.2 Dockerfile Dependencies (`package/`)
-* **package/Dockerfile**: Update `HARVESTER_UI_VERSION` and `HARVESTER_UI_PLUGIN_BUNDLED_VERSION` to use the UI branch (e.g., `release-harvester-v1.8`).
-* **package/upgrade/Dockerfile**: Update the BaseOS image version:
-  * `registry.opensuse.org/isv/rancher/harvester/os/v1.8/main/baseos:v1.8`
+* **package/Dockerfile**: Update `HARVESTER_UI_VERSION` and `HARVESTER_UI_PLUGIN_BUNDLED_VERSION` to use the UI branch (e.g., `release-harvester-v1.8`):
 
-### 2.3 Build Scripts (`scripts/`)
+```diff
+-ENV HARVESTER_UI_VERSION=${HARVESTER_UI_VERSION:-latest}
+-ENV HARVESTER_UI_PLUGIN_BUNDLED_VERSION=${HARVESTER_UI_PLUGIN_BUNDLED_VERSION:-latest}
++ENV HARVESTER_UI_VERSION=${HARVESTER_UI_VERSION:-release-harvester-v1.8}
++ENV HARVESTER_UI_PLUGIN_BUNDLED_VERSION=${HARVESTER_UI_PLUGIN_BUNDLED_VERSION:-release-harvester-v1.8}
+```
+
+* **package/upgrade/Dockerfile**: Update the BaseOS image version:
+
+```diff
+- FROM registry.opensuse.org/isv/rancher/harvester/os/dev/main/baseos:latest as baseos
++ FROM registry.opensuse.org/isv/rancher/harvester/os/v1.8/main/baseos:v1.8
+```
+
+### 2.3 Build Scripts (`scripts/`) (v1.8 and older only)
 * **scripts/build-iso**: Update `HARVESTER_INSTALLER_REF` to `v1.8`.
 * **scripts/generate-addons**: Update `HARVESTER_ADDONS_VERSION` to `v1.8`.
 
