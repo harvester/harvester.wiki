@@ -1,5 +1,6 @@
 # Releases
 
+* [Harvester v1.9.1](#harvester-v191) - Nov 2026
 * [Harvester v1.9.0](#harvester-v190) - Sep 2026
 * [Harvester v1.8.2](#harvester-v182) - Aug 2026
 * [Harvester v1.7.3](#harvester-v173) - Aug 2026
@@ -33,6 +34,21 @@
 * [Harvester v0.3.0](#harvester-v100) - October 2021
 * [Harvester v0.2.0](#harvester-v100) - April 2021
 
+## Harvester v1.9.1
+* [Release Notes](https://github.com/harvester/harvester/releases/tag/v1.9.1)
+* Dependent Component Upgrade
+  * K8s - RKE2 v1.36
+  * Longhorn - v1.12
+  * Rancher - v2.15
+  * KubeVirt - v1.8
+  * Kube-OVN - v1.16
+  * SLE Micro - v6.2
+  * CDI - 1.65
+* [Harvester MCP server for Rancher Liz integration](https://github.com/harvester/harvester/issues/10373)
+* [Graduate bare-metal container workload support to GA](https://github.com/harvester/harvester/issues/5820)
+* [LVM CSI driver - GA](https://github.com/harvester/harvester/issues/10564)
+* [Virtual Machine Auto Balance (descheduler) GA](https://github.com/harvester/harvester/issues/10779)
+
 ## Harvester v1.9.0
 * [Release Notes](https://github.com/harvester/harvester/releases/tag/v1.9.0)
 * Dependent Component Upgrade
@@ -42,7 +58,7 @@
   * KubeVirt - v1.8
   * Kube-OVN - v1.16
   * SLE Micro - v6.2
-  * CDI - 1.64
+  * CDI - 1.65
 * [UX/UI for new VM migration tool](https://github.com/harvester/harvester/issues/10417)
 * [Longhorn v2 data engine integration **Preview**](https://github.com/harvester/harvester/issues/9960)
 * [Unified backup and restore interface framework](https://github.com/harvester/harvester/issues/9135)
