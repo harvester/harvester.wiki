@@ -12,25 +12,22 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 
 # Planned Release
 
-## Harvester v1.9
+## Harvester v1.8
 
-### v1.9.1
-**ETA:** October 2026
+### v1.8.3
+**ETA:** Novemember 2026
 > [!Important]
-> The items below are tentatively planned for release.
+> 1.8.3 is a patch and security release.
 > 
 * Dependent Component Upgrade
-  * K8s - RKE2 v1.36
-  * Longhorn - v1.12
-  * Rancher - v2.15
-  * KubeVirt - v1.8
-  * Kube-OVN - v1.16
+  * K8s - RKE2 v1.34
+  * Longhorn - v1.11
+  * Rancher - v2.14
+  * KubeVirt - v1.7
+  * Kube-OVN - v1.15
   * SLE Micro - v6.2
   * CDI - 1.64
-* [Harvester MCP server for Rancher Liz integration](https://github.com/harvester/harvester/issues/10373)
-* [Graduate bare-metal container workload support to GA](https://github.com/harvester/harvester/issues/5820)
-* [LVM CSI driver - GA](https://github.com/harvester/harvester/issues/10564)
-* [Virtual Machine Auto Balance (descheduler) GA](https://github.com/harvester/harvester/issues/10779)
+
   
 ## Harvester v1.10
 
