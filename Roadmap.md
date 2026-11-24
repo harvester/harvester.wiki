@@ -42,11 +42,13 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
   * Rancher - v2.16
   * KubeVirt - v1.9
   * Kube-OVN - v1.17
-  * Base OS TBC (SLE Micro v6.2 or SLES 16.1)
+  * Base OS - (SLE Micro v6.2)
+  * CDI - 1.65
 * [Guest Cluster API (CAPI) provider for Harvester](https://github.com/harvester/harvester/issues/8850)
-* [Profiling for Upgrades to find areas to optimize](https://github.com/harvester/harvester/issues/10421)
 * [Reduce resources required by Longhorn as an install option](https://github.com/harvester/harvester/issues/9098)
-* [Resource Health Dashboard](https://github.com/harvester/harvester/issues/8436)
+* [Services Health Dashboard](https://github.com/harvester/harvester/issues/8436)
 * [Initial Engine for VM Backup/Restore with Third-Party Storage](https://github.com/harvester/harvester/issues/10567)
-* [Create the formal procedure for hotfix patch](https://github.com/harvester/harvester/issues/11362)
-* [Dual stack IPv4 Family First](https://github.com/harvester/harvester/issues/10637)
+* [Dual stack IPv4 Family First](https://github.com/harvester/harvester/issues/10637) - (NOTE: partical support)
+* [Support KubeOVN BGP](https://github.com/harvester/harvester/issues/10396)
+* [Support KubeOVN VPC Egress gateway](https://github.com/harvester/harvester/issues/10903)
+* [VNC Console improvements](https://github.com/harvester/harvester/issues/10420)
