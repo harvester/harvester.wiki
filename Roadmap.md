@@ -15,7 +15,7 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 ## Harvester v1.8
 
 ### v1.8.3
-**ETA:** Novemember 2026
+**ETA:** December 2026
 > [!Important]
 > 1.8.3 is a patch and security release.
 > 
