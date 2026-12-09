@@ -89,7 +89,7 @@ Harvester's daily ISO builds from the master branch will always use the latest r
 From time to time, we need to make changes to the base operating system.  Where to make the change depends on how broad or generic it is:
 
 - If we need to add or remove packages from the OS, we do it in baseos and/or baseos-headers in [isv:Rancher:Harvester:OS](https://build.opensuse.org/project/subprojects/isv:Rancher:Harvester:OS) on [OBS](https://build.opensuse.org/).
-- If we need to tweak configuration, or if for some other reason we have packages that can't be handled on OBS, we do it in either [os2](https://github.com/harvester/os2) or [harvester-installer](https://github.com/harvester/harvester-installer).
+- If we need to tweak configuration, or if for some other reason we have packages that can't be handled on OBS, we do it in either [os2](https://github.com/harvester/os2) or [harvester](https://github.com/harvester/harvester) (v1.9 and newer) or [harvester-installer](https://github.com/harvester/harvester-installer) (v1.8 and older).
 
 Here's some examples:
 
