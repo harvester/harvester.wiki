@@ -43,7 +43,7 @@ Where there are additional packages necessary to include in the baseos that _are
 | Repo | Number of Extra Packages |
 | ---- | ------------------------ |
 | https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:Dev   | 15 |
-| https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:v1.10 | 7  |
+| https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:v1.10 | 8  |
 | https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:v1.9  | 8  |
 | https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:v1.8  | 8  |
 | https://build.opensuse.org/project/show/isv:Rancher:Harvester:ExtraPackages:v1.7  | 8  |
@@ -58,27 +58,29 @@ On top of baseos, we have [os2](https://github.com/harvester/os2), which takes t
 
 Finally, [harvester-installer](https://github.com/harvester/harvester-installer) uses the os2 images from [rancher/harvester-os](https://hub.docker.com/r/rancher/harvester-os) to package everything up into the Harvester installer ISO.
 
-Branches of harvester-installer and os2 map to harvester-os container images as follows:
+NOTE: Starting with harvester v1.9.0, the harvester-installer code has been merged into the main [harvester](https://github.com/harvester/harvester) repository on github, so for harvester v1.8.x and earlier use the harvester-installer repo, but for v1.9.x and later, use the main harvester repo.
 
-| harvester-installer | os2               | rancher/harvester-os                | Image Published   |
-| ------------------- | ----------------- | ----------------------------------- | ----------------- |
-| master              | sle-micro         | rancher/harvester-os:sle-micro-head | daily (automatic) |
-| v1.10               | harvester-v1.10.x | rancher/harvester-os:v1.10-YYYYMMDD | when tagged       |
-| v1.9                | harvester-v1.9.x  | rancher/harvester-os:v1.9-YYYYMMDD  | when tagged       |
-| v1.8                | harvester-v1.8.x  | rancher/harvester-os:v1.8-YYYYMMDD  | when tagged       |
-| v1.7                | harvester-v1.7.x  | rancher/harvester-os:v1.7-YYYYMMDD  | when tagged       |
-| v1.6                | harvester-v1.6.x  | rancher/harvester-os:v1.6-YYYYMMDD  | when tagged       |
-| v1.5                | harvester-v1.5.x  | rancher/harvester-os:v1.5-YYYYMMDD  | when tagged       |
-| v1.4                | harvester-v1.4.x  | rancher/harvester-os:v1.4-YYYYMMDD  | when tagged       |
-| v1.3                | harvester-v1.3.x  | rancher/harvester-os:v1.3-YYYYMMDD  | when tagged       |
+Branches of harvester(-installer) and os2 map to harvester-os container images as follows:
+
+| harvester(-installer) | os2               | rancher/harvester-os                | Image Published   |
+| --------------------- | ----------------- | ----------------------------------- | ----------------- |
+| master                | sle-micro         | rancher/harvester-os:sle-micro-head | daily (automatic) |
+| v1.10                 | harvester-v1.10.x | rancher/harvester-os:v1.10-YYYYMMDD | when tagged       |
+| v1.9                  | harvester-v1.9.x  | rancher/harvester-os:v1.9-YYYYMMDD  | when tagged       |
+| v1.8                  | harvester-v1.8.x  | rancher/harvester-os:v1.8-YYYYMMDD  | when tagged       |
+| v1.7                  | harvester-v1.7.x  | rancher/harvester-os:v1.7-YYYYMMDD  | when tagged       |
+| v1.6                  | harvester-v1.6.x  | rancher/harvester-os:v1.6-YYYYMMDD  | when tagged       |
+| v1.5                  | harvester-v1.5.x  | rancher/harvester-os:v1.5-YYYYMMDD  | when tagged       |
+| v1.4                  | harvester-v1.4.x  | rancher/harvester-os:v1.4-YYYYMMDD  | when tagged       |
+| v1.3                  | harvester-v1.3.x  | rancher/harvester-os:v1.3-YYYYMMDD  | when tagged       |
 
 Specific Harvester releases map to specific tags, for example:
 
-| harvester-installer | os2       | rancher/harvester-os |
-| ------------------- | --------- | -------------------- |
-| v1.5.0-rc3          | v1.5-20250324 | rancher/harvester-os:v1.5-20250324
-| v1.4.2              | v1.4-20250311 | rancher/harvester-os:v1.4-20250311
-| v1.3.2              | v1.3-20240904 | rancher/harvester-os:v1.3-20240904
+| harvester(-installer) | os2       | rancher/harvester-os |
+| --------------------- | --------- | -------------------- |
+| v1.5.0-rc3            | v1.5-20250324 | rancher/harvester-os:v1.5-20250324
+| v1.4.2                | v1.4-20250311 | rancher/harvester-os:v1.4-20250311
+| v1.3.2                | v1.3-20240904 | rancher/harvester-os:v1.3-20240904
 
 Harvester's daily ISO builds from the master branch will always use the latest rancher/harvester-os:sle-micro-head image.
 
