@@ -61,9 +61,9 @@ Guest clusters using Overlay Networks (custom VPC) | ❌ | ❌ | ❌ | 🧪
 Feature | v1.6 | v1.7 | v1.8 | v1.9 | ETA
 -- | -- | -- | -- | -- | --
 Load Balancer | ❌ | ❌ | ❌ | ❌ | 🚧
-QoS Policies | ❌ | ❌ | ❌ | ❌ | ❌
-Traffic Mirroring | ❌ | ❌ | ❌ | ❌ | ❌
-Multi-Cluster Networking | ❌ | ❌ | ❌ | ❌ | ❌
+QoS Policies | ❌ | ❌ | ❌ | ❌ | 🚧
+Traffic Mirroring | ❌ | ❌ | ❌ | ❌ | 🚧
+Multi-Cluster Networking | ❌ | ❌ | ❌ | ❌ | 🚧
 BGP Integration (No NAT) | ❌ | ❌ | ❌ | ❌ | ⏳
 VPC Egress Gateway | ❌ | ❌ | ❌ | ❌ | ⏳
 Multicast Support  | ❌ | ❌ | ❌ | ❌ | ❌
