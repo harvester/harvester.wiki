@@ -12,27 +12,27 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 
 # Planned Release
 
-## Harvester v1.8
+## Harvester v1.9
 
-### v1.8.3
-**ETA:** December 2026
+### v1.9.2
+**ETA:** January 2027
 > [!Important]
-> 1.8.3 is a patch and security release.
+> 1.9.2 is a patch and security release.
 > 
 * Dependent Component Upgrade
-  * K8s - RKE2 v1.34
-  * Longhorn - v1.11
-  * Rancher - v2.14
-  * KubeVirt - v1.7
-  * Kube-OVN - v1.15
+  * K8s - RKE2 v1.36
+  * Longhorn - v1.12
+  * Rancher - v2.15
+  * KubeVirt - v1.8
+  * Kube-OVN - v1.16
   * SLE Micro - v6.2
-  * CDI - 1.64
+  * CDI - 1.65
 
   
 ## Harvester v1.10
 
 ### v1.10.0
-**ETA:** December 2026 (v1.10.0)
+**ETA:** December 2026
 > [!Important]
 > The items below are tentatively planned for release.
 
@@ -44,7 +44,6 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
   * Kube-OVN - v1.17
   * Base OS - (SLE Micro v6.2)
   * CDI - 1.65
-* [Guest Cluster API (CAPI) provider for Harvester](https://github.com/harvester/harvester/issues/8850)
 * [Reduce resources required by Longhorn as an install option](https://github.com/harvester/harvester/issues/9098)
 * [Services Health Dashboard](https://github.com/harvester/harvester/issues/8436)
 * [Initial Engine for VM Backup/Restore with Third-Party Storage](https://github.com/harvester/harvester/issues/10567)
@@ -52,3 +51,18 @@ This page primarily outlines the [upcoming release roadmap](#upcoming-releases) 
 * [Support KubeOVN BGP](https://github.com/harvester/harvester/issues/10396)
 * [Support KubeOVN VPC Egress gateway](https://github.com/harvester/harvester/issues/10903)
 * [VNC Console improvements](https://github.com/harvester/harvester/issues/10420)
+
+### v1.10.1
+**ETA:** February 2027
+> [!Important]
+> 1.10.1 is a patch and security release.
+> 
+* Dependent Component Upgrade
+  * K8s - RKE2 v1.37
+  * Longhorn - v1.13
+  * Rancher - v2.16
+  * KubeVirt - v1.9
+  * Kube-OVN - v1.17
+  * Base OS - (SLE Micro v6.2)
+  * CDI - 1.65
+* [Guest Cluster API (CAPI) provider for Harvester](https://github.com/harvester/harvester/issues/8850)
